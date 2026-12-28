@@ -1,0 +1,301 @@
+card,traits,visual_note
+P01,body lowwing one ovalfin round-tail roundtip short-hood singlefin slender spindle,"The smooth pointed nose has little underside projection. Domed cockpit well forward, intake behind it, rounded wing ends and low rounded fin."
+P02,belly body curved-wing one ovalfin round-tail roundtip short-hood singlefin slender spindle thin-tail,"Elliptical wings whose trailing edges curve almost throughout. Fine tail root, short raised hood and oval tailplane."
+P03,bar-tail body deep-body four glass highwing narrow-wing ovalfin twinfin,"Very long narrow shoulder wing, boxy belly, large round slab fins and a rectangular horizontal tail."
+P04,body broad clip-tip deep-body flatfin long-hood one radial singlefin straight-edge turret,"Fat fuselage, squared-off fin, long glazed roof culminating in a ball-shaped turret and very bluntly clipped wings."
+P05,body glass long-hood ovalfin round-tail roundtip singlefin slender taper two,"Long shallow hump on top of a smooth tube, rounded single fin and broad tapered wing with short curved tips."
+P06,body glass high-tail ovalfin taper turret twinfin two windows,"Tapered wings, row of cabin windows and high-mounted tailplane with end fins. A glazed nose and a raised rear gun position."
+P07,body fixed-wheels long-hood one radial roundtip singlefin split-hood struts,"Long segmented canopy over the cabin, blunt cowl, exposed struts, straight-edged outer wings with rounded ends and a tall trapezoid fin."
+P08,body fixed-wheels lowwing one ovalfin radial round-tail roundtip short-hood singlefin,There are permanent spatted wheels on a small low-wing airframe with a blunt cowl and rounded tail surfaces.
+P09,body broad glass high-roof long-hood mid-turret round-tail roundtip singlefin slant-fin turret two,"Pronounced continuous raised roof extending far aft of the cockpit, deep glass nose, back turret, broad wing and rounded tail."
+P10,body gull long-nose lowwing one ovalfin radial roundtip short-hood singlefin,"Pronounced inverted gull bend. The outboard wing rises again, and the long cowl leaves the canopy far back."
+P11,bar-tail body clip-tip long-hood ovalfin slender spindle straight-edge twinfin two,"Long single cabin over a tapered fuselage, blunt-cut outer wings, small rounded end fins and a nearly rectangular tailplane."
+P12,blunt-turret body broad glass long-body mushroom ovalfin roundtip singlefin slender taper turret two,Long circular tube reaching well past the fin and tapering wings with a nearly straight leading edge. Both ends have distinct transparent caps.
+P13,highwing hull long-body long-nose narrow-wing pylon roundtip singlefin struts two,"The wing sits on a central pylon and diagonal braces. Two propellers, boat hull and a long uninterrupted span."
+P14,bar-tail body flatfin narrow-tip slender straight-edge taper turret twinfin two,Two compact nacelles and a slim cabin between long strongly tapered wings with small squared-off tips. The fins have cut-off tops.
+P15,body flatfin glass long-hood singlefin struts taper twin-floats two,"Two engines on the wing, two long pontoon floats, glazed nose and squared fin."
+P16,body broad curved-wing deep-body one ovalfin radial roundtip short-hood singlefin wide-root,"Deep radial cowl on a thick body with a short hood, smoothly rounded fin and broad curved outer wings. The outer trailing edges curve strongly."
+P17,body broad clip-tip deep-body lowwing one ovalfin radial short-hood singlefin straight-edge,Bulky rounded nose and short raised hood set on a very deep body. Broad trapezoid wings with clipped ends.
+P18,body broad low-roof radial round-tail roundtip short-hood short-nose singlefin two,Large round nacelles ahead of a very short central nose. Low roof with a small separate blister aft and a short rounded tailplane.
+P19,belly body long-nose lowwing one ovalfin round-tail roundtip short-hood singlefin slender spindle straight-edge,Long sharp nose ahead of a short raised hood. A rectangular radiator sits underneath. Moderate wing taper to rounded tips.
+P20,body flatfin glass long-body long-nose narrow-wing pointed-tail singlefin taper turret two,"Long thin rear body with small low rectangular fin, great span for two nacelles and a small angular tailplane."
+P21,body deep-body glass high-roof mid-turret narrow-body roundtip singlefin turret two,"Unusually deep yet laterally thin forward fuselage, distinct upper turret and round tips. Front view shows the narrow cross section hanging below the wing."
+P22,body clip-tip fixed-wheels flatfin radial singlefin straight-edge taper three transport windows,"Three engines including one in the nose. Glazed cabin sides, squared fin, fixed wheels and long angular tapered wings."
+P23,bar-tail blunt-turret body broad clip-tip four glass mushroom ovalfin straight-edge turret twinfin,"Deep stepped nose, wide inner wings ending in visibly cut outer tips, end fins bulging around the tailplane."
+P24,bar-tail body broad clip-tip flatfin glass long-body turret twinfin two,"Strikingly long straight box with two short end fins, broad angular wings, blunt square tips and a projecting rear station."
+P25,booms glass narrow-tip short-nose straight-trailing twinfin two,Central greenhouse with little forward overhang. The wing has a nearly straight trailing edge and the booms taper to thin pointed fins.
+P26,aft-spikes aft-turret bar-tail body broad flatfin glass straight-edge turret twinfin two,"Slab end fins, prominent nose in front of two long nacelles, two-stage wing taper, turret on the spine."
+P27,aft-turret bar-tail blunt-turret body four glass ovalfin straight-edge taper turret twinfin upturn,"Strong outer dihedral from near the inner engines, broad parallel inner wing, rounded vertical fins, projecting nose and a dorsal turret."
+P28,aft-spikes aft-turret body deep-body glass long-body ovalfin roundtip singlefin straight-edge turret two,"Very round fuselage and tight, tall cockpit over the nose. Long nacelles with pointed rear ends, high rounded fin and rounded tips."
+P29,body chin long-nose lowwing one ovalfin roundtip short-hood singlefin spindle straight-edge,"The cowling is narrow on top with a pronounced chin under the spinner. A rounded fin and straight, tapering outer wings with curved ends."
+P30,bar-tail belly body clip-tip flatfin long-nose lowwing one short-hood singlefin spindle straight-edge,"Straight-cut tips on both wing and tail, almost flat fin cap, squared canopy and an aft ventral scoop."
+P31,body curved-wing lowwing one roundtip short-hood singlefin slant-fin slender spindle wide-root,"Very rounded wings and wide root. Behind the low, nearly flush canopy the profile sweeps into a sharply raked, triangular fin."
+P32,body broad clip-tip flatfin long-hood one radial singlefin straight-edge wide-root,"Flat-topped tapering fin, elongated canopy and unusually angular wings. The leading edge changes direction well away from the root."
+P33,body lowwing one round-tail roundtip short-hood singlefin slant-fin slender spindle thin-tail,A narrow nose and small squared canopy lead to a low swept fin with little vertical area below it. Wing ends are rounded.
+P34,body glass high-roof long-body pointed-tail roundtip short-hood singlefin slant-fin taper two,Blunt glazing drops into a low long back just behind the forward crew compartment. Long tapering wings and a swept rounded fin.
+P35,aft-turret body flatfin four long-body lowwing narrow-tip singlefin straight-edge taper windows,"Straight taper to short cut tips, a low wing under an extended window row, almost flat-topped fin and four nacelles."
+P36,body broad four glass long-body ovalfin roundtip singlefin straight-edge turret,Deep elongated body. Four engines on broad short-looking wings terminating in generous curves. High single rounded fin.
+P37,four highwing hull narrow-wing pylon slender struts twinfin wing-floats,"Four propellers across a parasol wing carried high on braces above a slim boat hull, paired fins and outboard floats."
+P38,body four lowwing ovalfin round-tail roundtip singlefin taper transport windows,"Unbroken passenger tube with a low wing, a normal rounded tailplane, four small nacelles and a row of windows."
+P39,aft-spikes bar-tail body broad flatfin glass long-body roundtip twinfin two,"Large round-ended wings, compact deep nose glazing, long taper into two small slab fins and a projecting tail sting."
+P40,body broad glass low-roof mid-turret ovalfin round-tail roundtip short-hood singlefin turret two,"A projecting stepped nose, cockpit roof ending just behind it, a small separate turret and a short, round tailplane."
+P41,bar-tail body clip-tip lowwing one radial short-hood singlefin slant-fin wide-root,"A very short round cowl, small hood near mid-wing and swept-back fin on a slim rear body. Both the wings and tailplane end rather squarely."
+P42,aft-spikes body long-body low-roof ovalfin round-tail roundtip singlefin spindle taper thin-tail two,"Slim smooth nose between long pointed spinners. Shallow roof, clean taper, tall fin and an almost elliptical tailplane."
+P43,deep-body four highwing hull roundtip singlefin struts wing-floats,"Four engines over a deep stepped boat hull with underwing floats. High single fin, unlike the forked tails of the other four-engine hulls."
+P44,body broad chin deep-body one ovalfin roundtip short-hood singlefin spindle straight-edge,"Bulging vertical mouth hanging below the spinner. Thick body, tall broadly rounded tail and broad wings with fairly straight taper."
+P45,body lowwing singlefin slant-fin straight-trailing taper transport two windows,"Swept leading edges and nearly straight trailing edges, two engines, long windowed cabin and a broad fin."
+P46,aft-spikes body clip-tip flatfin glass highwing long-body narrow-body singlefin straight-edge turret two,The nose is slim and glazed. Both high-set nacelles extend aft in points. The fin has a short flat cap.
+P47,bar-tail body glass narrow-tip straight-edge taper thin-tail turret twinfin two,Extremely thin stick of a rear fuselage following a very deep central pod. Two end fins and strongly tapered wings.
+P48,body high-tail highwing long-hood one roundtip singlefin spindle,"Single propeller below the high wing line, a separate pair of broad trailing flaps and a high tailplane."
+P49,body long-hood one ovalfin radial roundtip singlefin struts twin-floats,"Large round cowl over twin braced pontoons, long divided cockpit, rounded fin and almost rectangular wings."
+P50,body broad long-hood lowwing one ovalfin radial roundtip singlefin split-hood straight-edge wide-root,"Long divided hood, big rounded vertical fin, generous wing root chord and outer wings narrowing to short rounded ends."
+P51,body broad curved-wing deep-body glass ovalfin round-tail roundtip singlefin turret two,"A broad glazed nose flows into the roof. Look at the deep body, curved paddle wings and broad oval tailplane."
+P52,deep-body gull highwing hull ovalfin twinfin two wing-floats,"Twin-engine boat with angled fins, underwing floats and high cranked wing sloping down from the engines."
+P53,body broad long-hood one radial round-tail roundtip singlefin slender straight-edge,"Long low greenhouse and a comparatively slim rear body, smooth rounded tips, gently tapered wide wings and near-oval tailplane."
+P54,body deep-body four glass roundtip singlefin taper turret,"Very large triangular dorsal transition into the vertical fin. Four engines on low, tapered round-ended wings. Aft gun station."
+P55,body long-body radial roundtip singlefin three turret,"Three propellers with one in the nose, pronounced dorsal hump behind it, large curved single fin and moderate taper."
+P56,bar-tail booms long-nose ovalfin roundtip spindle twinfin two,Two separate booms carry oval fins. The centre pod projects well past the propellers and the tail bar projects very little beyond the booms.
+P57,body clip-tip fixed-wheels long-hood one singlefin spindle split-hood upturn,"Long extended cowl, spatted legs and a round fin. The tailplane sits above the wing line. The short upturned extensions at the wingtips are conspicuous in both front views."
+P58,belly body broad one ovalfin roundtip short-hood singlefin spindle straight-edge,"Long straight upper cowling, raised short hood and a box projecting below the middle of the fuselage. Broad wings with rounded ends."
+P59,body broad long-hood lowwing one ovalfin radial roundtip singlefin straight-edge wide-root,"Short barrel cowl, divided greenhouse, modest fin with a steep front edge. The wing broadens sharply at the centre."
+P60,bar-tail deep-body four highwing hull ovalfin twinfin wing-floats,"Four engines on a high wing, a stepped boat hull, vertical fins at both ends of the tail and floats at the wing extremities."
+L001,curved-wing one round-tail spindle,"The underside view shows a single cowling, a continuously curved wing outline and a short elliptical tailplane."
+L002,singlefin twin-floats two,A single centre fin and two small nacelles with widely spaced floats directly beneath them. The tips are narrow without extra floats.
+L003,thin-tail twinfin two,"An almost stalk-like tail leads out of a very deep pod, especially clear in the upper aircraft."
+L004,four twinfin upturn,"From below, note the rising outboard panels beyond the inner engines and the long bar between the end fins."
+L005,four singlefin transport,"The overhead three-quarter view shows a wide, nearly constant-depth cabin, four short engine stubs and one tall swept fin."
+L006,four hull struts twinfin,"Light truss work supports the high wing clear of the boat, with four propellers and two fins."
+L007,long-nose lowwing one radial,"An unusually long, parallel-sided single cowl ahead of a short canopy. The nearer wing root drops well below the body."
+L008,broad clip-tip one radial,Very broad wing with strongly cut tips and nearly straight leading edges. Large short cowl and close-set rear planes.
+L009,body four long-body,Four prominent circles along a shallow wing with a substantial centre body. Note how far the straight tailplane projects beyond the rear belly.
+L010,body long-hood singlefin slender two,"Two closely overlapping spinners. Long low cabin and small smooth dorsal hump on a slim tube, rounded fin with an exposed wheel below."
+L011,high-roof singlefin slant-fin two,Compact boxy raised cockpit and strongly rising rounded fin. Outer wing tapers continuously from the engine.
+L012,ovalfin slender twinfin two,Two nacelles protrude below the wing. The straight body is unusually slim before the tailbar with two rounded endplates.
+L013,body radial short-nose singlefin two,"Aft view with two large round engine housings, short cabin ahead of a clean back and strongly upswept tailplane. The same large B-roundel-RQ markings occur in the other decks."
+L014,fixed-wheels straight-edge three,Two circles on the wing and one on the nose. Both wheels project below them. The trailing edge tapers out to cropped wing tips.
+L015,deep-body glass roundtip straight-edge two,"Below each straight stretch of leading edge is a deep nacelle. Circular engine fronts, broad glazed nose, thick central body, and gently rounded tips."
+L016,chin one ovalfin spindle,"Blunt squared area directly below the spinner, then a smooth belly. The vertical fin arches with a full rounded trailing edge."
+L017,lowwing singlefin slant-fin transport,A long rounded fuselage free of dorsal turrets. The upper view shows wings low on the body and one broad raked fin with a straight trailing edge.
+L018,narrow-body roundtip two,Two large round nacelles stand clear of the narrow deep centre section. A small round-ended tail is visible between them.
+L019,broad one radial short-hood,The round face of the large single engine occupies the entire front. Behind the small cockpit the body stays thick and the near wing is very broad.
+L020,deep-body glass ovalfin singlefin two,The whole rounded nose is glazed and merges smoothly with the cockpit. Deep central body between the engines. Single oval fin.
+L021,clip-tip taper three,On the large silhouette there are three projecting engines. The wings taper to angular ends and the horizontal tail shows a separate trailing strip.
+L022,long-body narrow-wing two,"The engines are close to the body on unusually long, narrow wings. The underwing view exposes a very long bow forward of their centre line."
+L023,one short-hood spindle,The spinner flows back into a curved lower nose. Small hood well forward with a separate dorsal inlet behind it.
+L024,clip-tip lowwing one radial,The round engine projects from a thick centre section. The wings start low and finish with little abrupt flat ends.
+L025,four glass singlefin,"The long fairing slopes up to the fin. Four engines, low broad wings and extensive nose glazing."
+L026,body broad roundtip twinfin two,A conspicuous extension aft of the tail bar. End fins stand above it. Large tip radii and prominent engine spinners.
+L027,high-tail taper twinfin two,Looking down the wing tapers away from two nacelles. The unusually broad tail carries upright fins that cross the ends of the horizontal surface.
+L028,aft-spikes body twinfin two,"Two strongly projecting aft nacelle points. Rectangular tail bar with slab fins, long glazed nose."
+L029,aft-spikes round-tail roundtip spindle two,Twin pointed nacelles extend behind a rounded tapered wing. Very slim aft body terminates in a nearly oval tailplane.
+L030,four highwing hull narrow-wing,The larger silhouette shows a long straight high wing with four separated nacelles. There are two smaller outboard projections below it and a long narrow rear body.
+L031,hull singlefin wing-floats,"A high rounded bow, low stabilising float beneath the wing, and a single very high fin swept at the front."
+L032,four lowwing windows,"Two engines on the near wing, more beyond the fuselage. Window row, low wing and high simple fin."
+L033,long-hood ovalfin singlefin taper two,"Two engines under a tapering wing. Behind the pilot there is a second long low glazed crest with a nearly flat center, then a tall rounded fin."
+L034,fixed-wheels one radial short-hood,"Two large faired wheels, low wing, barrel cowl and a small raised single enclosure."
+L035,booms long-nose two,Twin booms linked at the back. The nose projects well forward of the propeller discs.
+L036,four highwing hull wing-floats,"Four engines along the high wing with two outboard floats on thin legs. The dark, deep lower hull hangs below the centre."
+L037,one round-tail roundtip spindle,"A long slender engine nose, rounded, relatively broad outer tips and a horizontal tail which is itself round-ended."
+L038,long-hood one ovalfin radial,"Short drum cowl almost touching a compact gridded greenhouse. Mast at its front, small rounded fin and a visible wheel under the tail."
+L039,bar-tail clip-tip one spindle,"A sharp spinner, narrow rear body and straight, short, bar-like horizontal tail. Look for corners at the near wing end."
+L040,curved-wing one radial wide-root,Exceptionally broad and curved wings. The engine has one round open mouth with its lowest section in shadow. A small horizontal tail extends behind.
+L041,aft-spikes bar-tail twinfin two,"From below look for the narrow spikes behind two nacelles. A straight bar with end fins crosses the long, thin rear section."
+L042,long-hood one radial struts,"Round front, single propeller and two sets of struts running down to overlapping long floats. The near side obscures the far one. Notice the rounded fin and divided hood."
+L043,long-hood one radial struts,"The rear perspective shows a deep central float, braced wing floats and a very long cockpit aft of a single round cowling."
+L044,chin deep-body one spindle,The conspicuous deep mouth directly underneath the spinner extends almost as low as the bottom of the fuselage. Large rounded fin.
+L045,lowwing one spindle,"A slim central spinner faces the viewer. Both wings start low on the fuselage, distinctly below the thin horizontal tail."
+L046,body narrow-tip taper twinfin two,Long taper to short squared tips. Check end plates on the horizontal tail and the graphically straight outer wing edges.
+L047,hull twinfin two wing-floats,"Wing hanging floats, steeply inclined fins and two large engines above the boat-shaped centre."
+L048,one short-hood slant-fin thin-tail,The short rectangular glazing and mast sit ahead of a very slim tail cone. The fin slopes up behind the canopy.
+L049,curved-wing one slant-fin spindle,"Very full curved wings. Pointed nose, low canopy and steep triangular fin."
+L050,body singlefin straight-trailing transport two,"Transport cabin, two large nacelles. Rear wing edge nearly straight across while the leading edge sweeps strongly back."
+L051,short-hood singlefin taper two,The canopy comes to an abrupt step near the nose. Two engine axes flank a deep forward body that narrows rapidly to a single-fin tail.
+L052,booms narrow-tip two,A short central object lies between two thin booms ending at a tail bridge. The lit right wing tapers to a particularly narrow end.
+L053,gull one radial,The deep break either side of the cowl creates an unmistakable pair of elbows in the wing.
+L054,bar-tail one radial wide-root,"Underside with a deep engine ring, broadening wing roots and a narrow, almost straight-bar tailplane. The outer edges are slightly rounded."
+L055,fixed-wheels three,"Three widely separated cowls including one on the centreline, hanging wheels and angular tapered wings."
+L056,broad chin deep-body one spindle,"A huge intake directly below a large light spinner, bulky body and broad rounded wings. The mouth hangs well below the wing root."
+L057,one roundtip,A broad separate trailing plane stands clear of each rounded wing.
+L058,body flatfin long-hood one,"The trailing edge of the near wing changes direction sharply at the elbow. Broad and angular cut-off tail, long divided cabin."
+L059,one radial struts,The single central float has an X of thin braces below a round cowling. Compare the smaller floats at the tips and allow for a change in float fit.
+L060,body roundtip singlefin taper two,Two round cowls on clean tapered wings with smoothly curved ends. There is a long plain tail cone and a rounded vertical fin.
+L061,deep-body glass mid-turret singlefin turret two,"The rounded forward glazing occupies most of the depth. The second firing position sits immediately behind the cockpit, close to the wing, well ahead of the fin."
+L062,broad one radial roundtip straight-edge,"Short central cowl projects from a wide, almost straight leading edge. Compare the sharply tapering rear body with the small oval tailplane."
+L063,high-tail highwing long-hood one,The tailplane is visibly high on the fin. The long canopy sits at the high wing roots and the lone engine projects well ahead.
+L064,one radial roundtip wide-root,"The near panel is broad and straight-edged, rounding off at the tip. A thick cylindrical section of cowling sits behind a small spinner."
+L065,body long-body roundtip twinfin two,"Very long central fuselage and tail stake, end fins, round-tipped broad wings."
+L066,broad one roundtip spindle,"The single spinner is well ahead of unusually broad roots and a prominent thick cowling. Wings taper to short, rounded ends."
+L067,four lowwing singlefin,"The rear view has four hanging nacelles, a single central fin and a low wing root. The horizontal tail spans about a quarter of the wing."
+L068,low-roof singlefin spindle two,"Pointed spinners, low smooth cockpit bump and a long fine rear body under a tall fin."
+L069,thin-tail twinfin two,Tail resembles a thin rod projecting from the central pod. Two wing nacelles and two upright end plates.
+L070,fixed-wheels one upturn,"Spats, sharply upswept far wingtip, extended cowl and a rounded vertical tail. The horizontal tail is above the main wing line."
+L071,body flatfin four singlefin,"Four narrow nacelles and a ventral projection. Long taper to a very small tip, fin cut nearly flat across the top."
+L072,four lowwing singlefin transport,"A continuous, cigar-like fuselage ends in a tall rounded fin. Two short engines on the nearer of two low wings, and a small window row."
+L073,body clip-tip four twinfin,"Four engines, broad body and paired upright plates. On the far wing the outer edge meets a short, cut-off tip at a definite corner."
+L074,body flatfin transport windows,Long row of rectangular windows. Angular short tapering wings and an almost flat cap on the large vertical tail.
+L075,deep-body four singlefin turret,The swept base of the lone high fin almost joins a small rounded hump farther forward. Two nacelles on the left are especially clear.
+L076,long-hood one upturn,"Look at the sharply upturned end of the far wing. The engine is narrow, a separate float hangs from the near wing, and the tall fin curves into the glazed cabin."
+L077,aft-spikes roundtip twinfin two,Large rounded outer tips and very broad inner panels. Both engine bodies come to sharp points behind the wings. The tail has end plates.
+L078,body singlefin taper transport two,Large smooth passenger cabin with a low wing. The leading edge sweeps back much more than the trailing edge.
+L079,hull narrow-wing pylon two,Two nacelles sit on a long narrow wing held above the bow. There are side blisters behind the wing and a large rounded tailplane.
+L080,one short-hood spindle,No prominent radiator under the pointed nose. A distinct intake lies behind the forward canopy. Rounded far wingtip and fin.
+L081,body four narrow-wing twinfin,"Four engines at the leading edge of a narrow wing high on the deep fuselage, twin fins on a thin straight tail."
+L082,clip-tip deep-body one radial short-hood,"Boxy cowling, distinct short high cockpit and a deep fuselage. Outer end of the near wing is cut off."
+L083,round-tail roundtip short-nose two,"Large round nacelles reach almost as far as the compact central nose. Tail ends are rounded, outer wing taper regular."
+L084,body two,"The nearest silhouette shows two humps flanking a projecting middle and a straight, shallow wing. The distance leaves few useful tail details."
+L085,body flatfin long-hood one turret,"A gun projects past the long glazing, with a turret at its back and a severely cut-off fin."
+L086,high-tail highwing one,"The wing is above the only engine. A high horizontal tail, exposed tailwheel and deep enclosed fuselage."
+L087,taper twinfin two,"The two nearest silhouettes have thin, steadily tapering outer panels and small vertical elements at either end of a tail bar."
+L088,glass high-roof two,Head-on the roof and the forward glazed compartment form two distinct tiers. The two cowls are spaced well out along the central wing.
+L089,glass low-roof turret two,A single dorsal turret on the long stretch aft of the rather flat forward cabin. Two engines and a glazed nose project ahead of the wing.
+L090,one radial roundtip struts,One large central float and smaller outer floats on trusses. The large round nose and rounded wing ends remain useful across gear changes.
+L091,one roundtip short-hood slant-fin spindle thin-tail,"Slim mottled fuselage, small raised angular hood and low swept fin with an overhanging rudder. Both wings taper to rounded ends."
+L092,long-hood one singlefin,An elongated cabin rises behind the single blunt nose. Look under the wing for a long hanging store and behind it for a single tall fin.
+L093,one roundtip spindle thin-tail,"Slender body, rounded ends, dark inserts just outboard of the belly under each wing. Straight taper nearly to the tips."
+L094,curved-wing deep-body glass two,The two propeller axes straddle a broad body with a continuous glazed nose. Both outer wing outlines are almost elliptical in plan.
+L095,gull one radial,The kink of the inverted gull wing is conspicuous just outside the fuselage. There is a single deep round cowling and a small high canopy.
+L096,one radial straight-edge wide-root,Broad straight taper out to rounded tips and a conspicuous line of perforations along the lower trailing edge. The forward section has one broad cowl.
+L097,singlefin three,One nose engine and the other two on the wings of the nearest aircraft. All have a distinctive single triangular fin and a raised cabin forward.
+L098,one radial roundtip straight-edge wide-root,The three plan views show both the short blunt cowl and a wide root narrowing along the outer panels to short curved ends.
+L099,gull one radial,Pronounced downward bend beside the radial cowling and rising outer panels. The flat outer faces make the elbow especially clear.
+L100,body lowwing taper transport two,"A rounded, stepped flight deck, a largely unbroken transport fuselage and two small radial engines. Straight tapering wings attach low on the body."
+L101,body clip-tip twinfin two,"A long central taper, wing ends cut nearly square and a straight rectangular tail between very small end plates."
+L102,booms short-nose two,Flat trailing edge and two extremely thin booms. The transparent centre points barely ahead of the propellers.
+L103,flatfin long-hood one radial,Long multi-place hood followed by a fin with a clearly flat cap. The near leading edge changes direction.
+L104,fixed-wheels one upturn,"Single central nose, two exposed wheels, almost rectangular wings with little upturned tips, and a shorter tailplane high in the image."
+L105,highwing hull pylon,The closest two silhouettes have a boat-shaped lower body separated from a long nearly straight elevated wing. The view gives little detail in the tips.
+L106,broad one roundtip spindle straight-edge,"Long nose ahead of the straight leading edge, broad panels with round ends and a rounded fin. The guns are in two close pairs."
+L107,body three,Two separate wing engines and a third in the nose. The raised position behind the flight deck gives the upper outline a hump.
+L108,body glass high-roof long-hood two,The high cabin forms a continuous ridge well behind the forward glazing. The dorsal position is almost merged into that ridge.
+L109,hull twinfin two wing-floats,The overhead view shows a two-engine high wing ending in suspended floats and a narrow tail with two upright plates.
+L110,belly broad one spindle,"The broad near wing comes out below a short raised hood. Look underneath for the squared ventral box, clear of the spinner."
+L111,twin-floats two,Two substantial parallel floats below a twin-engine fuselage with a long projecting nose. Compare its position with the nearer engine.
+L112,body curved-wing roundtip two,"Continuous bowed leading and trailing contours, two projecting nacelles and an almost elliptical tailplane. The body flares abruptly near the wing root."
+L113,curved-wing one radial roundtip,"Large cylindrical cowl, broad roots and a long continuous curve on each outer trailing edge. Compare the chunky centre body."
+L114,clip-tip one radial short-hood slant-fin,Compact hood and very short cylinder seen from behind. The swept tail has a blunt upper corner. The far wing has a straight end.
+L115,hull singlefin wing-floats,"Pronounced step in the hull, outboard float and a single tall fin."
+L116,highwing hull pylon two,"Only two engines, sitting on a long unbroken wing with visible clearance above the hull."
+L117,flatfin glass highwing singlefin two,"Angular fin and an especially long glazed nose. The wing runs near the top of the fuselage, above the nacelles."
+L118,four hull struts twinfin,Four propeller crosses over the water. Large triangular open braces beneath the wing and two separate tail plates.
+L119,taper thin-tail twinfin two,A very thin central stick connects the deep twin-engine centre to a straight bar with upright fins on its ends. The outer panels taper sharply.
+L120,glass high-tail twinfin two,High horizontal tail well above the cockpit with thin end fins. Compare the rectangular transparent panels in the nose and top blister.
+L121,belly long-nose one roundtip spindle,"Long pointed nose with a short canopy behind it, rounded tips and a shadowed rectangular projection under the middle."
+L122,booms glass short-nose two,Large glazing facets cover the short cabin between two long engine booms. Each boom ends at its own standing fin.
+L123,glass roundtip singlefin two,The shot from below shows a pointed transparent nose and two nacelles extending well behind the leading edge. The wing ends in rounded tips.
+L124,chin deep-body one spindle,The section of the nose under the propeller projects down into a deep rectangular chin. A short cockpit sits above the wing.
+L125,body four narrow-tip taper,Four separate nacelles. Slim outboard wings narrowing to very short tips and a long underside projection.
+L126,body four taper twinfin,Four engine humps project past the leading edge. The trailing edge runs forward to a rounded right tip and the tail carries end fins.
+L127,narrow-wing pointed-tail singlefin two,Long slender wing with two engine projections. Angular triangular tailplane and a tall single fin over a long aft body.
+L128,glass high-roof singlefin two,A raised second tier above the forward windows and two round cowls. The cabin roof remains high behind the mast before dropping away.
+L129,four highwing hull twinfin,Four distinct nacelle tops on an almost straight high wing. The two vertical end plates rise above a bent tailplane and the hull hangs well below the centre.
+L130,flatfin long-hood one turret,"The side-on aircraft has a broad cabin ending at a distinct raised dome. Flat fin cap, deep fuselage and a single propeller."
+L131,lowwing one radial short-hood,Single large front ring with spinner. The small framed hood rises suddenly just behind the low-set wing.
+L132,narrow-tip taper twinfin two,Small paired fins at the edges of a stubby tail and two wing nacelles. Both wing edges converge towards narrow straight-cut tips.
+L133,body highwing two,"In the lower silhouette, the clearest of the formation, the low-hanging narrow body is well below the wing and flanked by two nacelles."
+L134,body glass twinfin two,The forward glazing projects between two round engine fronts. Two small fins are carried at opposite ends of a horizontal bar.
+L135,long-hood one roundtip slender,"Long, low, divided cockpit behind the radial engine. Large rounded outer wings. A hook hangs below the slender rear body."
+L136,body four singlefin,"Four propellers, glazed end and the long concave transition of the tail into an enormous triangular fin."
+L137,four narrow-wing ovalfin twinfin,The very high aspect ratio wing has four bulges along it. Note the large oval end plates on the short horizontal tail.
+L138,body flatfin long-body twinfin,"A long box-like body, almost level, ends in a gun position projecting behind two clipped upright fins. The wing has a broad root."
+L139,clip-tip fixed-wheels one,Straight clipped tips and one long nose. Look beneath the wings for the wheels held well apart at the ends of splayed legs.
+L140,fixed-wheels one singlefin,Above and below the fuselage centreline are a single upright tail and a small tailwheel. Streamlined fixed wheels project either side in the distance.
+L141,chin one ovalfin short-hood spindle,The vertical chin hangs well below the pointed spinner. Curved fin. The small aircraft above shows the same contour.
+L142,slender twinfin two,"Two engines on a broad centre wing, a smooth short nose and a very slender, low body tapering towards a pair of vertical plates."
+L143,glass high-roof pointed-tail singlefin two,"Compact abrupt glazed compartment ahead of the two engines, long tapering wings and small sharply angled tailplane."
+L144,flatfin four long-body,"Long, almost level upper fuselage with a low dome. Four nacelles are seen in pairs. Both the lone fin and far wingtip are cut square."
+L145,radial short-nose singlefin two,"The large nacelles lead the central nose. Short raised hood, clean upper profile with one small bump and sharply tilted tailplane. Side reads B-roundel-RQ."
+L146,lowwing one short-hood spindle,"One small spinner, a slim upper engine cover, a short angular windscreen and low wings with a rounded, full leading edge."
+L147,blunt-turret body glass long-body singlefin two,"A very long tube with a high single fin. The glazed rear cap is a blunt, nearly upright face. Another cap at the nose."
+L148,four hull twinfin,Two fins at the ends of a bar and a deep boat bow under a high four-engine wing.
+L149,blunt-turret body long-body singlefin turret two,A gun position with a blunt glazed end projects behind the single fin. There is another in front. The body is a long almost straight tube.
+L150,short-nose singlefin two,Two large engine circles are almost level with the short blunt nose. The thick rear body narrows suddenly just ahead of one swept fin.
+L151,body narrow-wing singlefin two,"Only two nacelles on an unusually long, high-aspect wing with a small swept horizontal tail."
+L152,broad clip-tip one radial,"A short thick front and large, wide wing panels. The far wing has a blunt corner rather than a long pointed tip."
+L153,body narrow-tip twinfin two,There is a very narrow central section between the two round engines. Below them is a short tail bar with two small vertical blades. The wingtips are thin.
+L154,glass short-hood singlefin turret two,A stepped cockpit stands over a separate glazed nose. The dorsal position protrudes above the low rear body. See the sharply defined near engine and rounded tip.
+L155,long-hood one radial roundtip struts,"One main float with small wing floats on braced supports, a long canopy and a short round cowling. Wing ends are curved."
+L156,curved-wing deep-body one radial short-hood,Deep barrel nose below a short angular hood. Follow the light near wing to its long curving tip.
+L157,body glass narrow-body roundtip turret two,In the near-plan view compare the narrow body to the width of the engines and look for the round turret just behind the wing.
+L158,chin one short-hood spindle,"A large bulge beneath the spinner drops away rapidly toward the wing. A small, framed angular cockpit rises behind a long engine cover."
+L159,belly clip-tip one spindle,"Angular, clipped wings with a very definite opening at the rear of a deep fairing well beneath the belly. One slim engine nose."
+L160,body clip-tip slender twinfin two,"Box-ended angular wings on a fine single fuselage, with small curved fins at both tips of the straight tail."
+L161,hull singlefin wing-floats,High narrow fin above a stepped hull. Two distinct outboard floats supported by struts.
+L162,ovalfin roundtip singlefin two,Dark underside with two cowls and a thin light line across the outer wing. The single rounded fin rises over a round-ended tail.
+L163,aft-spikes highwing singlefin two,"The long, underslung nacelles end in sharp points well behind the wing. The narrow central body projects beneath a high wing."
+L164,long-hood one ovalfin radial split-hood,"Look at the wide opaque separation in the long divided hood, and the generous curvature on the tall fin."
+L165,body singlefin taper two,"A nearly head-on silhouette with prominent double engine circles on a high, long tapered wing. The shorter rear plane spans both engines without end plates."
+L166,fixed-wheels lowwing one,Look under the low wing of the upper aircraft for two enclosed wheels on narrow spats. It has one large central cowling.
+L167,deep-body hull ovalfin twinfin,"The hull is deep with a step underneath. Its two vertical fins are unusually round, like discs, in the rear three-quarter view."
+L168,body glass turret twinfin two,"Angular slab fins, large nose ahead of the two engines and a very prominent dorsal gun position. Nearly untapered inner wing."
+L169,body flatfin long-body twinfin two,Straight-sided rear body projecting past the tailplane. Small blunt end fins and a long forward extension with a glazed tip.
+L170,booms long-nose ovalfin two,"A long rounded pod sticks out in front of two engines. Behind them thin booms run into oval fins, linked by a narrow horizontal tail."
+L171,one roundtip spindle straight-edge,"Round-cornered wings with quite straight inboard trailing edges, slim pointed nose and tapered fuselage. Compare the straight outer edge to more continuously curved wings."
+L172,body four roundtip taper,"Four engines distributed in pairs on a wing tapering to smooth, rounded tips. A deep central body carries a small projection below its middle."
+L173,belly long-nose one short-hood spindle,"Rectangular projection well back under the wing, ahead of a narrow tail cone. Sharp spinner well ahead of the short canopy."
+L174,highwing hull two wing-floats,"Floats on parallel braces close to both tips, a high wing, two engines near the middle and a bow curving up in front."
+L175,pointed-tail taper two,"The underside has a pronounced triangular horizontal tail. Two short broad nacelles flank the nose, while the fuselage runs back into a sharp point."
+L176,broad clip-tip four twinfin,The near wing has a broad root and a conspicuously cropped end. Below it are a glazed nose and two rounded fins.
+L177,body deep-body singlefin straight-edge two,Look at the long nearly straight wing edge either side of the nacelles. Two deep engine pods hang well below the wing. The body is substantial and the rear plane has no end fins.
+L178,one roundtip spindle straight-edge,"The long slim nose ends in a pointed spinner. Straight-edged tapered wings with curved tips, and a distinct depth below the forward fuselage."
+L179,one radial short-hood slant-fin,"Short, thick radial cowl with a rounded spinner, a small raised hood and a rather thin rear body leading into a raked fin."
+L180,one roundtip spindle thin-tail,"The dark underside shows a single slim engine nose. The straight, tapering outer panels have round caps, and the body narrows abruptly behind the wing."
+L181,belly one short-hood spindle,The long engine cover runs to the small propeller hub. The box below the wing is separate from the spinner. A raised sliding hood is visible.
+L182,bar-tail booms two,The nearer silhouettes have a tall central pod between two distinct projecting bodies. A full-width horizontal tail ties the two booms together.
+L183,long-hood one roundtip wide-root,"A long greenhouse and large wing roots. Note the perforated panels well out along the wide, round-ended wing."
+L184,curved-wing singlefin two,From the rear the two nacelles blend into the thick curved wing roots. A single arched fin rises well above the tailplane.
+L185,clip-tip flatfin one short-hood spindle,"The engine compartment is long and narrow, fin and wingtips end in straight lines and the cockpit roof is angular."
+L186,deep-body long-hood one turret,On the aircraft at left a rounded turret stands clear at the very back of the long greenhouse. The single nose is blunt and the belly deep.
+L187,aft-spikes body deep-body glass roundtip two,Very wide circular body alongside the engine diameters. A pointed rear extension on each nacelle and rounded wingtips.
+L188,long-hood one radial split-hood wide-root,"The tall curved rear fin and the long hood stand out. Look for a substantial opaque panel between the two groups of windows, much wider than a frame bar."
+L189,high-tail long-hood one spindle,A long framed cockpit behind the spinner. The horizontal tail cuts right through the upper half of the fin.
+L190,booms glass short-nose two,Twin booms carry a small glazed centre cabin ending close to the propeller discs.
+L191,hull twinfin two wing-floats,"Stepped hull with two propellers, canted end fins and hanging floats on both wings."
+L192,body broad four roundtip singlefin,"Four short nacelles, deep body and a compact wing with a generous round end. No deep fairing in front of the vertical tail."
+L193,bar-tail clip-tip one spindle,"Straight ends on the tail and wings. Narrow pointed spinner in front of long, nearly straight wing edges."
+L194,body roundtip three,"Three propeller positions including one on the centreline. Rounded far wing, pronounced bump on the upper fuselage."
+L195,booms spindle two,Two pointed spinners leading the tail booms. The central pod extends far forward between them. Straight crossbar at the back.
+L196,bar-tail four hull twinfin,The keel line and boat bow are visible between two nacelles on each side. Two end fins and small float structures at the tips.
+L197,broad flatfin twinfin two,There are two upright fins with a short flat cap. Deep straight-edged wing panels have blunt outer ends and flank a conspicuously long cabin.
+L198,fixed-wheels long-hood one radial,"Exposed wheels on diagonal struts, long glazed cabin under a mast, short round engine and rounded wing ends."
+L199,body four lowwing transport,"Two pairs of propellers, smooth passenger nose, low-slung wings and steadily tapering rear fuselage."
+L200,curved-wing one round-tail thin-tail,The whole outer trailing edge curves into an ellipse and the horizontal tail is a much smaller oval. Very narrow tail root.
+L201,curved-wing one ovalfin roundtip spindle,"The near wing has a strongly curved continuous outline. Compare the fine upper nose line, rounded fin and shallow belly under the radiator."
+L202,body clip-tip four twinfin,"Near-plan silhouette. Fairly straight taper from the inboard engines, short cut ends and more than one fin."
+L203,one singlefin,The damaged aircraft is in profile. The high lone fin has a sloping front. One propeller remains at the end of a slender elongated nose.
+L204,flatfin long-hood one radial,The dark tail has a particularly flat top. The canopy is long and rises only a little above the fuselage.
+L205,glass high-roof long-hood singlefin two,Continuous bulky raised roof leading from the stepped forward glass back to the low turret. Compare the second plane above it.
+L206,one twin-floats,Only the nose has a propeller. Look at the long parallel pontoons and the bracing between them.
+L207,long-hood twinfin two,Two propellers flank a long pointed dark nose. Behind it is a long row of panes and a narrow body leading to paired fins.
+L208,body four mushroom turret twinfin,Immediately behind the raised cockpit there is a small dark mushroom on a stalk. Further aft is a round turret. Tall twin fins straddle the tailplane.
+L209,flatfin highwing singlefin two,In the turn the wing is clearly near the top of the fuselage. Two hanging nacelles and a squared vertical cap.
+L210,body long-body three,Dorsal hump above a long slim body. On the nearest machine a propeller at the end of the main nose projects ahead of the lateral engine positions.
+L211,body twinfin two windows,Row of dark windows aft of a glazed nose and two end fins on a tailplane carried above the rear fuselage.
+L212,flatfin twin-floats two,"Large separate floats, a high cut-off fin and extended nose ahead of the wing engine, best seen on the right."
+L213,struts twin-floats two,"Two long floats, nearly as long as the fuselage, with heavy upright braces. The raised cabin extends over the centre of the span."
+L214,narrow-wing pointed-tail singlefin two,Compare how narrow the wing is compared with the long central tube. Tiny rear fin and small sharp-ended tailplane.
+L215,highwing hull slender,"Distant side view with a shallow, upturned bow and long thin rear body. The entire engine and wing mass sits distinctly above the hull."
+L216,glass low-roof singlefin turret two,"Look at the raised, separate rear turret and graded steps in the front glazing. The intervening back is low."
+L217,round-tail spindle thin-tail two,The propeller hubs project well ahead of streamlined nacelles. A very thin tapering aft body runs into a rounded horizontal tail.
+L218,aft-spikes low-roof two,"Two long housings with tapering aft ends, a very low cockpit, and a slim centre section that narrows quickly behind the wing."
+L219,one radial twin-floats,Two large parallel floats under a short round single nose. The wing has broad curved caps and the glazing extends well behind its root.
+L220,hull pylon singlefin two,"Two nacelles on an almost constant-chord wing standing high, visibly detached from the upper hull."
+L221,one radial roundtip slender,"The underside shows a short cylindrical engine, softly rounded outer panels and an extremely narrow taper to a rounded tailplane."
+L222,curved-wing one slant-fin spindle,"Elliptical outer panels, fine tapering body, low canopy and triangular raked tail. Note the long uninterrupted curve behind the root."
+L223,body four highwing twinfin,Four engine nacelles surround a deep fuselage projecting down below a high narrow wing. There are two rounded tail plates.
+L224,glass long-hood ovalfin singlefin two,Rear view with two large round cowls. A long low glass ridge with a loop on top is visible between the antenna mast and the tall banded fin.
+L225,aft-turret body deep-body glass roundtip singlefin two,Large circular transparent nose and a small raised flight deck. The rear blister sits closer to the fin than to the cockpit. Rounded outer wing.
+L226,body four ovalfin twinfin,"On the lowest aircraft look for the long central body, paired engines on either side and rounded upright fins at the tailplane ends."
+L227,fixed-wheels one radial,Two massive wheel fairings below the nose of a compact single with a rounded fin and round wingtips.
+L228,body four twinfin upturn,"Rounded fins, a deep centre section with outboard wings at an angle to the centre line and a long nose ahead of the engines."
+L229,curved-wing one round-tail spindle,"Look at the far side of the wing for its continuously curved contour. Slender nose, small enclosure and nearly oval tailplane."
+L230,four long-body singlefin turret,A long central body has a tall single tail at one end and a bulbous nose at the other. Look for a mid-back turret and four wing engines.
+L231,body broad clip-tip twinfin two,Very broad outer panels each end in a short flat cut. Compare the two small vertical fins inset near the ends of a long horizontal tail.
+L232,body four highwing narrow-wing twinfin,Paired engines on the raised near wing. Very long narrow wing above a deep flat-sided body and circular end fins.
+L233,curved-wing one spindle wide-root,The trailing edges on both sides form smooth arcs. The very broad root narrows to rounded tips. A slim nose lies ahead of a short hood.
+L234,long-hood one radial split-hood,Two blocks of canopy glazing separated by a long dark interval. One thick engine housing with a small tip in front of the propeller.
+L235,body broad four roundtip singlefin,"Long box behind a wing with generous chord, four round nacelles and broadly rounded tips. The single fin is high and compact."
+L236,one ovalfin spindle straight-edge,Two side views show a single propeller with a pointed hub and a rounded fin. Compare the almost straight outer wing edges on the lower machine.
+L237,high-tail twinfin two windows,A row of windows follows the wing. The horizontal tail with oval end plates stands high over a rounded short body and two small engines.
+L238,deep-body one radial short-hood,"One large circular nose in deep shadow, high small bubble and a thick midsection in which the wing root sits low."
+L239,long-hood one radial turret,Rear ball-shaped endpoint to the hood and very deep radial-engine fuselage. The two distant examples show the squared fin.
+L240,aft-spikes bar-tail twinfin two,"Looking down on two long nacelles pointed aft, the dark central body ends in a thin bar with upright plates at both ends."

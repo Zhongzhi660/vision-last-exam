@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/trans-aircraft-strips-001"
+version = "0.1.0"
+description = "Reconstruct 240 halftone photographs from 2400 shuffled pieces and reunite them with 360 recognition drawings"
+keywords = ["vle", "trans", "aircraft", "image-registration", "archival-reconstruction"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D06 Transportation & Aerospace"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+source_platform = "Internet Archive"
+source_id = "Fm30-30, Recognition Pictorial Manual (1943), 60 selected pairs of PDF pages between 21 and 180"
+source_license = "Public Domain Mark 1.0 on the Internet Archive item. See NOTICE."
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 78
+image_resolution = "3840x2880"
+reward_rule = "Every drawing, photograph, piece, flip and vertical correction must be correct. Entry order and the order of photographs within each entry are free."
+
+[agent]
+timeout_sec = 10800
+
+[environment]
+build_timeout_sec = 900
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

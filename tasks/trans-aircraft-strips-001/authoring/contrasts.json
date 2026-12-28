@@ -1,0 +1,1148 @@
+{
+  "frozen_utc": "2026-12-28T16:47:35+00:00",
+  "protocol": "Use all components with more than one feasible cover. Take the photographs that change between the best and next distinct cover in each component. Also omit each individual required picture trait in turn and take the photographs that change in the first newly tied or preferred cover, when one exists. Keep all such cases. Randomize design order, photo order and case order. Use only the candidate drawings and affected pictures, with capacities common to both alternatives. No proposed choices, page keys, class names or feedback. Score the first completed response to each case. This is a restricted check of visually close alternatives selected with the worked solution, not a blind whole-task trial.",
+  "prompt": "Compare these lettered aircraft designs to the numbered photographs. Each design has two triplets showing plan, head-on and side views. Use visible structural evidence, allowing for differences of viewpoint, markings, equipment and variants. In particular, some designs can use either wheels or floats. Match every numbered photograph to a design, using each letter the indicated number of times. Return only a JSON object with \"assign\" as one string of capital letters in picture order, and \"cue\" as one short visual justification per picture in a list of strings.",
+  "cases": [
+    {
+      "test": "omit L208 mushroom",
+      "designs": [
+        "P27",
+        "P23"
+      ],
+      "cards": [
+        "L208",
+        "L226"
+      ],
+      "counts": [
+        1,
+        1
+      ]
+    },
+    {
+      "test": "omit L201 curved-wing",
+      "designs": [
+        "P02",
+        "P19"
+      ],
+      "cards": [
+        "L201",
+        "L203"
+      ],
+      "counts": [
+        1,
+        1
+      ]
+    },
+    {
+      "test": "omit L216 low-roof",
+      "designs": [
+        "P40",
+        "P12"
+      ],
+      "cards": [
+        "L216",
+        "L084"
+      ],
+      "counts": [
+        1,
+        1
+      ]
+    },
+    {
+      "test": "omit L143 pointed-tail",
+      "designs": [
+        "P09",
+        "P34"
+      ],
+      "cards": [
+        "L128",
+        "L088",
+        "L011",
+        "L143"
+      ],
+      "counts": [
+        2,
+        2
+      ]
+    },
+    {
+      "test": "omit L065 twinfin",
+      "designs": [
+        "P12",
+        "P26",
+        "P39"
+      ],
+      "cards": [
+        "L134",
+        "L084",
+        "L041",
+        "L028",
+        "L065"
+      ],
+      "counts": [
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "test": "runner-up P07 P49",
+      "designs": [
+        "P07",
+        "P49"
+      ],
+      "cards": [
+        "L043",
+        "L042"
+      ],
+      "counts": [
+        1,
+        1
+      ]
+    },
+    {
+      "test": "runner-up P01 P19 P29 P31 P44 P48 P53 P58",
+      "designs": [
+        "P58",
+        "P44"
+      ],
+      "cards": [
+        "L066",
+        "L236"
+      ],
+      "counts": [
+        1,
+        1
+      ]
+    },
+    {
+      "test": "omit L202 clip-tip",
+      "designs": [
+        "P27",
+        "P23"
+      ],
+      "cards": [
+        "L226",
+        "L202"
+      ],
+      "counts": [
+        1,
+        1
+      ]
+    },
+    {
+      "test": "omit L175 pointed-tail",
+      "designs": [
+        "P34",
+        "P40",
+        "P12"
+      ],
+      "cards": [
+        "L084",
+        "L175",
+        "L165",
+        "L162"
+      ],
+      "counts": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "test": "omit L154 short-hood",
+      "designs": [
+        "P12",
+        "P40"
+      ],
+      "cards": [
+        "L084",
+        "L154"
+      ],
+      "counts": [
+        1,
+        1
+      ]
+    },
+    {
+      "test": "omit L051 taper",
+      "designs": [
+        "P34",
+        "P40",
+        "P05",
+        "P12",
+        "P09"
+      ],
+      "cards": [
+        "L084",
+        "L128",
+        "L088",
+        "L051",
+        "L011",
+        "L060",
+        "L162"
+      ],
+      "counts": [
+        2,
+        1,
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "test": "omit L022 narrow-wing",
+      "designs": [
+        "P40",
+        "P12",
+        "P20"
+      ],
+      "cards": [
+        "L022",
+        "L162",
+        "L165",
+        "L084"
+      ],
+      "counts": [
+        1,
+        2,
+        1
+      ]
+    },
+    {
+      "test": "omit L223 highwing",
+      "designs": [
+        "P27",
+        "P03"
+      ],
+      "cards": [
+        "L223",
+        "L226"
+      ],
+      "counts": [
+        1,
+        1
+      ]
+    },
+    {
+      "test": "omit L187 aft-spikes",
+      "designs": [
+        "P51",
+        "P28"
+      ],
+      "cards": [
+        "L020",
+        "L187"
+      ],
+      "counts": [
+        1,
+        1
+      ]
+    },
+    {
+      "test": "omit L047 two",
+      "designs": [
+        "P60",
+        "P52"
+      ],
+      "cards": [
+        "L047",
+        "L167"
+      ],
+      "counts": [
+        1,
+        1
+      ]
+    },
+    {
+      "test": "omit L127 narrow-wing",
+      "designs": [
+        "P34",
+        "P20"
+      ],
+      "cards": [
+        "L175",
+        "L127"
+      ],
+      "counts": [
+        1,
+        1
+      ]
+    },
+    {
+      "test": "omit L135 slender",
+      "designs": [
+        "P53",
+        "P48"
+      ],
+      "cards": [
+        "L135",
+        "L057"
+      ],
+      "counts": [
+        1,
+        1
+      ]
+    },
+    {
+      "test": "runner-up P50 P59",
+      "designs": [
+        "P59",
+        "P50"
+      ],
+      "cards": [
+        "L038",
+        "L064"
+      ],
+      "counts": [
+        1,
+        1
+      ]
+    },
+    {
+      "test": "omit L168 twinfin",
+      "designs": [
+        "P26",
+        "P39",
+        "P12"
+      ],
+      "cards": [
+        "L041",
+        "L084",
+        "L168"
+      ],
+      "counts": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "test": "runner-up P05 P09 P12 P21 P34 P40",
+      "designs": [
+        "P40",
+        "P05",
+        "P12"
+      ],
+      "cards": [
+        "L060",
+        "L084",
+        "L162"
+      ],
+      "counts": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "test": "omit L051 short-hood",
+      "designs": [
+        "P34",
+        "P40",
+        "P12"
+      ],
+      "cards": [
+        "L051",
+        "L162",
+        "L084",
+        "L165"
+      ],
+      "counts": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "test": "omit L089 low-roof",
+      "designs": [
+        "P40",
+        "P12"
+      ],
+      "cards": [
+        "L084",
+        "L089"
+      ],
+      "counts": [
+        1,
+        1
+      ]
+    },
+    {
+      "test": "omit L020 deep-body",
+      "designs": [
+        "P51",
+        "P40"
+      ],
+      "cards": [
+        "L020",
+        "L162"
+      ],
+      "counts": [
+        1,
+        1
+      ]
+    },
+    {
+      "test": "omit L134 twinfin",
+      "designs": [
+        "P26",
+        "P39",
+        "P12"
+      ],
+      "cards": [
+        "L134",
+        "L041",
+        "L084"
+      ],
+      "counts": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "test": "runner-up P16 P17 P32 P41",
+      "designs": [
+        "P16",
+        "P17"
+      ],
+      "cards": [
+        "L019",
+        "L238"
+      ],
+      "counts": [
+        1,
+        1
+      ]
+    },
+    {
+      "test": "omit L137 narrow-wing",
+      "designs": [
+        "P27",
+        "P03"
+      ],
+      "cards": [
+        "L137",
+        "L226"
+      ],
+      "counts": [
+        1,
+        1
+      ]
+    },
+    {
+      "test": "omit L165 taper",
+      "designs": [
+        "P12",
+        "P40"
+      ],
+      "cards": [
+        "L162",
+        "L165"
+      ],
+      "counts": [
+        1,
+        1
+      ]
+    },
+    {
+      "test": "omit L177 straight-edge",
+      "designs": [
+        "P28",
+        "P51"
+      ],
+      "cards": [
+        "L177",
+        "L020"
+      ],
+      "counts": [
+        1,
+        1
+      ]
+    },
+    {
+      "test": "omit L082 deep-body",
+      "designs": [
+        "P17",
+        "P41"
+      ],
+      "cards": [
+        "L131",
+        "L082"
+      ],
+      "counts": [
+        1,
+        1
+      ]
+    },
+    {
+      "test": "omit L112 curved-wing",
+      "designs": [
+        "P40",
+        "P51"
+      ],
+      "cards": [
+        "L162",
+        "L112"
+      ],
+      "counts": [
+        1,
+        1
+      ]
+    },
+    {
+      "test": "runner-up P11 P14 P24 P26 P39 P47",
+      "designs": [
+        "P24",
+        "P39",
+        "P26"
+      ],
+      "cards": [
+        "L168",
+        "L041",
+        "L138",
+        "L197",
+        "L134"
+      ],
+      "counts": [
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "test": "runner-up P35 P38",
+      "designs": [
+        "P38",
+        "P35"
+      ],
+      "cards": [
+        "L032",
+        "L067"
+      ],
+      "counts": [
+        1,
+        1
+      ]
+    },
+    {
+      "test": "omit L073 clip-tip",
+      "designs": [
+        "P23",
+        "P27"
+      ],
+      "cards": [
+        "L226",
+        "L073"
+      ],
+      "counts": [
+        1,
+        1
+      ]
+    },
+    {
+      "test": "omit L118 struts",
+      "designs": [
+        "P60",
+        "P37"
+      ],
+      "cards": [
+        "L148",
+        "L118"
+      ],
+      "counts": [
+        1,
+        1
+      ]
+    },
+    {
+      "test": "omit L238 deep-body",
+      "designs": [
+        "P17",
+        "P41"
+      ],
+      "cards": [
+        "L131",
+        "L238"
+      ],
+      "counts": [
+        1,
+        1
+      ]
+    },
+    {
+      "test": "omit L215 slender",
+      "designs": [
+        "P60",
+        "P37"
+      ],
+      "cards": [
+        "L148",
+        "L215"
+      ],
+      "counts": [
+        1,
+        1
+      ]
+    }
+  ],
+  "selection_sha256": "c51a80816a4c63de97172e53c82475dc9b95e5b1753e534f13f4e7a46f0c3aa8",
+  "responses": [
+    {
+      "start": "2026-12-28T16:48:33+00:00",
+      "end": "2026-12-28T16:48:41+00:00",
+      "issues": [],
+      "input_sha256": "2283fa49a6d59d94017358e060e7b6aca3ac1aa0be87f270c10362d44d04ebb8",
+      "model": "gpt-6.3-astra",
+      "reasoning": "high",
+      "tier": "priority",
+      "text": "{\"assign\":\"BA\",\"cue\":[\"High tailplane with twin rounded fins, low cockpit and prominent central dorsal turret.\",\"Rounded wingtips, raised cockpit canopy and twin oval tail fins match A.\"]}",
+      "usage": {
+        "input_tokens": 5583,
+        "output_tokens": 60,
+        "total_tokens": 5643
+      }
+    },
+    {
+      "start": "2026-12-28T16:48:41+00:00",
+      "end": "2026-12-28T16:48:48+00:00",
+      "issues": [],
+      "input_sha256": "f04684ccc901ff9845a10093df7c7488825438d535549b64833dabcd039a20e4",
+      "model": "gpt-6.3-astra",
+      "reasoning": "high",
+      "tier": "priority",
+      "text": "{\"assign\":\"AB\",\"cue\":[\"Broad elliptical wing, rounded fin and relatively high tailplane match A.\",\"Tall upright fin, low-mounted tailplane and angular framed canopy match B.\"]}",
+      "usage": {
+        "input_tokens": 5256,
+        "output_tokens": 74,
+        "total_tokens": 5330
+      }
+    },
+    {
+      "start": "2026-12-28T16:48:48+00:00",
+      "end": "2026-12-28T16:49:02+00:00",
+      "issues": [],
+      "input_sha256": "305cda2cb6e3dee5db9f64d8f598fc04cddb364fe793fbf924115700e1280f61",
+      "model": "gpt-6.3-astra",
+      "reasoning": "high",
+      "tier": "priority",
+      "text": "{\"assign\":\"AB\",\"cue\":[\"Rounded wingtips, extensively glazed pointed nose and broad swept fin match A.\",\"Long, nearly straight wings with closely spaced engines and a deep fuselage match B.\"]}",
+      "usage": {
+        "input_tokens": 4555,
+        "output_tokens": 101,
+        "total_tokens": 4656
+      }
+    },
+    {
+      "start": "2026-12-28T16:49:02+00:00",
+      "end": "2026-12-28T16:49:13+00:00",
+      "issues": [],
+      "input_sha256": "67ae0b3d6a93a4a27088abed3dbd37a797c6693fa7242c51b88ddaeb267967a4",
+      "model": "gpt-6.3-astra",
+      "reasoning": "high",
+      "tier": null,
+      "text": "{\"assign\":\"AABB\",\"cue\":[\"Stepped cockpit above a projecting glazed nose and strongly rounded wingtips.\",\"Pronounced outer-wing dihedral and small leading-edge projections outboard of the engines.\",\"Long smooth fuselage, compact framed canopy and broad tapered tailplane.\",\"Long engine nacelles, slender uninterrupted rear fuselage and low-mounted tailplane.\"]}",
+      "usage": {
+        "input_tokens": 9759,
+        "output_tokens": 155,
+        "total_tokens": 9914
+      }
+    },
+    {
+      "start": "2026-12-28T16:49:13+00:00",
+      "end": "2026-12-28T16:49:31+00:00",
+      "issues": [],
+      "input_sha256": "0e55ddb20ec56db58002206a0b3959672083b3e101b55c57fa92a264c57e5e7d",
+      "model": "gpt-6.3-astra",
+      "reasoning": "high",
+      "tier": "priority",
+      "text": "{\"assign\":\"BACBC\",\"cue\":[\"Twin tall rounded fins, broad tapered wings and long pointed nacelles.\",\"Single central fin, long tapered wings and unadorned tailplane tips.\",\"Rounded wingtips, pointed nacelle extensions and small twin end fins.\",\"Tall rounded twin fins, glazed projecting nose and elongated nacelles.\",\"Slender fuselage, rounded wingtips and short trapezoidal twin fins.\"]}",
+      "usage": {
+        "input_tokens": 8991,
+        "output_tokens": 150,
+        "total_tokens": 9141
+      }
+    },
+    {
+      "start": "2026-12-28T16:49:31+00:00",
+      "end": "2026-12-28T16:49:37+00:00",
+      "issues": [],
+      "input_sha256": "2be3e806e241e4efc1131eddc4ed1aba75c0e329100e418a09d351286439ca27",
+      "model": "gpt-6.3-astra",
+      "reasoning": "high",
+      "tier": "default",
+      "text": "{\"assign\":\"AB\",\"cue\":[\"Long multi-panel canopy, broad tapered wings and large rounded tailplane match A in float configuration.\",\"Short raised canopy, slender rear fuselage, rounded fin and cross-braced twin floats match B.\"]}",
+      "usage": {
+        "input_tokens": 5536,
+        "output_tokens": 52,
+        "total_tokens": 5588
+      }
+    },
+    {
+      "start": "2026-12-28T16:49:37+00:00",
+      "end": "2026-12-28T16:49:42+00:00",
+      "issues": [],
+      "input_sha256": "124de5cc7ce1988cd197abbfdce0174c4bd1febb3ce2dc55f0bae6853d78d15d",
+      "model": "gpt-6.3-astra",
+      "reasoning": "high",
+      "tier": "priority",
+      "text": "{\"assign\":\"BA\",\"cue\":[\"Deep chin radiator beneath the blunt nose and compact canopy match B.\",\"Smooth tapered nose, long framed canopy and exposed tailwheel match A.\"]}",
+      "usage": {
+        "input_tokens": 5489,
+        "output_tokens": 64,
+        "total_tokens": 5553
+      }
+    },
+    {
+      "start": "2026-12-28T16:49:42+00:00",
+      "end": "2026-12-28T16:49:58+00:00",
+      "issues": [],
+      "input_sha256": "4dd6a281faf0947d376b4832b13113d2378ce970309b456079b92c282c25b55b",
+      "model": "gpt-6.3-astra",
+      "reasoning": "high",
+      "tier": "priority",
+      "text": "{\"assign\":\"AB\",\"cue\":[\"Rounded wingtips, raised cockpit canopy and tall oval twin fins match A.\",\"Squared-off wingtips, tapered wings and projecting inner nacelles match B.\"]}",
+      "usage": {
+        "input_tokens": 4555,
+        "output_tokens": 106,
+        "total_tokens": 4661
+      }
+    },
+    {
+      "start": "2026-12-28T16:49:59+00:00",
+      "end": "2026-12-28T16:50:06+00:00",
+      "issues": [],
+      "input_sha256": "40b0826153463e2e251ed8203302d3354abd2817880194aa51450fc09af48715",
+      "model": "gpt-6.3-astra",
+      "reasoning": "high",
+      "tier": "priority",
+      "text": "{\"assign\":\"CACB\",\"cue\":[\"Deep fuselage and closely spaced engines on long, slender wings.\",\"Widely spaced nacelles, projecting nose and sharply tapering rear fuselage.\",\"Close-set engines, broad fuselage and rounded tail projecting beyond the tailplane.\",\"Rounded triangular fin, exposed tailwheel and dorsal gun position aft of the wings.\"]}",
+      "usage": {
+        "input_tokens": 9417,
+        "output_tokens": 178,
+        "total_tokens": 9595
+      }
+    },
+    {
+      "start": "2026-12-28T16:50:06+00:00",
+      "end": "2026-12-28T16:50:11+00:00",
+      "issues": [],
+      "input_sha256": "2c9e88b14c39989d0d1234db05a53b91f6de5c49416b0fd8360f1c80d6dccf7d",
+      "model": "gpt-6.3-astra",
+      "reasoning": "high",
+      "tier": "priority",
+      "text": "{\"assign\":\"AB\",\"cue\":[\"Long, nearly level tapered wings and a deep fuselage match A.\",\"Rounded wingtips, angular glazed nose, swept rounded fin and exposed tailwheel match B.\"]}",
+      "usage": {
+        "input_tokens": 5489,
+        "output_tokens": 80,
+        "total_tokens": 5569
+      }
+    },
+    {
+      "start": "2026-12-28T16:50:12+00:00",
+      "end": "2026-12-28T16:50:24+00:00",
+      "issues": [],
+      "input_sha256": "edeaac022f65e140e01ec9a746f06e4d14a46301d04420d70d71e494d5c69e55",
+      "model": "gpt-6.3-astra",
+      "reasoning": "high",
+      "tier": "priority",
+      "text": "{\"assign\":\"DEEAACB\",\"cue\":[\"Long, deep fuselage with closely spaced engines and nearly straight wings.\",\"Stepped glazed nose, raised cockpit and broad rounded wingtips.\",\"Widely spaced radial engines with distinctive small outboard wing intakes.\",\"Raised glazed cockpit, underslung nose gondola and long engine nacelles.\",\"Compact framed cockpit, tapered wings and rounded triangular fin.\",\"Broad tapered wings, slender rear fuselage and tall rounded fin.\",\"Small dorsal gun turret, projecting glazed nose and exposed tailwheel.\"]}",
+      "usage": {
+        "input_tokens": 15352,
+        "output_tokens": 301,
+        "total_tokens": 15653
+      }
+    },
+    {
+      "start": "2026-12-28T16:50:24+00:00",
+      "end": "2026-12-28T16:50:35+00:00",
+      "issues": [],
+      "input_sha256": "b7bb4e35871eb53820c2a23edb66e7a51555dd5ea9169d9a8a2e3e639ef7c167",
+      "model": "gpt-6.3-astra",
+      "reasoning": "high",
+      "tier": "priority",
+      "text": "{\"assign\":\"CABB\",\"cue\":[\"Long tapered wings, closely spaced nacelles and angular tailplane with clipped tips.\",\"Rounded fin, elliptical tailplane and exposed tailwheel match A.\",\"Twin round nacelles, broad tapered wings and wide triangular tailplane match B.\",\"Long nearly straight wings, prominent engine humps and deep central fuselage match B.\"]}",
+      "usage": {
+        "input_tokens": 9417,
+        "output_tokens": 277,
+        "total_tokens": 9694
+      }
+    },
+    {
+      "start": "2026-12-28T16:50:35+00:00",
+      "end": "2026-12-28T16:50:40+00:00",
+      "issues": [],
+      "input_sha256": "21fa967c69bef9be5ad8d292abf0f5dc35f94a0bab4dad8e983c561585c166be",
+      "model": "gpt-6.3-astra",
+      "reasoning": "high",
+      "tier": "priority",
+      "text": "{\"assign\":\"BA\",\"cue\":[\"High-mounted slender wings, deep fuselage, glazed nose and broad rounded twin fins match B.\",\"Tall narrow twin fins, projecting tailwheel and elongated engine nacelles match A.\"]}",
+      "usage": {
+        "input_tokens": 5630,
+        "output_tokens": 62,
+        "total_tokens": 5692
+      }
+    },
+    {
+      "start": "2026-12-28T16:50:40+00:00",
+      "end": "2026-12-28T16:50:45+00:00",
+      "issues": [],
+      "input_sha256": "322decced26bc3c7a38209d0deabcc6c600f85ced1876624a29c6890bdf4ce45",
+      "model": "gpt-6.3-astra",
+      "reasoning": "high",
+      "tier": "default",
+      "text": "{\"assign\":\"AB\",\"cue\":[\"Rounded glazed nose, low dorsal canopy, projecting tailwheel and rounded fin match A.\",\"Long pointed nacelle extensions behind the wings, tapered wings and pointed rear fuselage match B.\"]}",
+      "usage": {
+        "input_tokens": 5536,
+        "output_tokens": 49,
+        "total_tokens": 5585
+      }
+    },
+    {
+      "start": "2026-12-28T16:50:45+00:00",
+      "end": "2026-12-28T16:50:50+00:00",
+      "issues": [],
+      "input_sha256": "31afc8b07e47960563a340357de6082ba29f024e9ca65c7d61d83edf7ed5d587",
+      "model": "gpt-6.3-astra",
+      "reasoning": "high",
+      "tier": "priority",
+      "text": "{\"assign\":\"BA\",\"cue\":[\"Twin engines, strut-braced outboard floats and tapered twin tail fins match B.\",\"Four engine nacelles, deep hull and large oval twin tail fins match A.\"]}",
+      "usage": {
+        "input_tokens": 5489,
+        "output_tokens": 47,
+        "total_tokens": 5536
+      }
+    },
+    {
+      "start": "2026-12-28T16:50:50+00:00",
+      "end": "2026-12-28T16:50:55+00:00",
+      "issues": [],
+      "input_sha256": "e60b1c9bda1674846ba643a4a5950ce24dfcbf4699b42962b8cb68264892220f",
+      "model": "gpt-6.3-astra",
+      "reasoning": "high",
+      "tier": "priority",
+      "text": "{\"assign\":\"AB\",\"cue\":[\"Widely spaced round engine nacelles and a broad, rounded-tip tailplane match A.\",\"Long slender fuselage, closely spaced nacelles and angular tailplane match B.\"]}",
+      "usage": {
+        "input_tokens": 5442,
+        "output_tokens": 95,
+        "total_tokens": 5537
+      }
+    },
+    {
+      "start": "2026-12-28T16:50:55+00:00",
+      "end": "2026-12-28T16:51:08+00:00",
+      "issues": [],
+      "input_sha256": "11174c6195238a291ec3dc4c848be808a2bcbeb76c54a6e594db2a4af41320ad",
+      "model": "gpt-6.3-astra",
+      "reasoning": "high",
+      "tier": "priority",
+      "text": "{\"assign\":\"AB\",\"cue\":[\"Broad tapered wings with rounded tips, a long glazed canopy and a low-mounted tailplane match A.\",\"Nearly straight wing leading edges and distinctive detached inboard trailing-edge flaps match B.\"]}",
+      "usage": {
+        "input_tokens": 4555,
+        "output_tokens": 106,
+        "total_tokens": 4661
+      }
+    },
+    {
+      "start": "2026-12-28T16:51:08+00:00",
+      "end": "2026-12-28T16:51:15+00:00",
+      "issues": [],
+      "input_sha256": "2f2f08c39fdaa8499a1654a595e82d692fda21f580db194c6346bbc5a0fa583d",
+      "model": "gpt-6.3-astra",
+      "reasoning": "high",
+      "tier": "priority",
+      "text": "{\"assign\":\"AB\",\"cue\":[\"Tall narrow fin with nearly vertical trailing edge and a raised, heavily framed canopy match A.\",\"Broad rounded fin, straight wing leading edge and prominent propeller spinner match B.\"]}",
+      "usage": {
+        "input_tokens": 4215,
+        "output_tokens": 110,
+        "total_tokens": 4325
+      }
+    },
+    {
+      "start": "2026-12-28T16:48:33+00:00",
+      "end": "2026-12-28T16:48:40+00:00",
+      "issues": [],
+      "input_sha256": "7b52239fd76367a5638a3df7d60529041fe21a9d0564476c53c0e0cb1bce3abe",
+      "model": "gpt-6.3-astra",
+      "reasoning": "high",
+      "tier": "priority",
+      "text": "{\"assign\":\"BCA\",\"cue\":[\"Twin tail fins, rounded wingtips and sharply pointed nacelle extensions match B.\",\"Closely spaced engines, gently rising outer wings and a single central fin match C.\",\"Broad twin fins, glazed nose and dorsal turret well behind the wings match A.\"]}",
+      "usage": {
+        "input_tokens": 8338,
+        "output_tokens": 103,
+        "total_tokens": 8441
+      }
+    },
+    {
+      "start": "2026-12-28T16:48:40+00:00",
+      "end": "2026-12-28T16:48:48+00:00",
+      "issues": [],
+      "input_sha256": "fa43aafafe4e2ff1e99b4b30a6e010d236b209ed59d03844db4b488025896776",
+      "model": "gpt-6.3-astra",
+      "reasoning": "high",
+      "tier": "default",
+      "text": "{\"assign\":\"BCA\",\"cue\":[\"Broad tapered wings with rounded tips, long engine nacelles and a swept-leading-edge tailplane.\",\"Nearly straight wings, closely spaced engine humps and a deep, blunt-ended fuselage.\",\"Rounded triangular fin with a distinctive stepped rudder hinge, oval tailplane and small dorsal turret.\"]}",
+      "usage": {
+        "input_tokens": 8197,
+        "output_tokens": 153,
+        "total_tokens": 8350
+      }
+    },
+    {
+      "start": "2026-12-28T16:48:48+00:00",
+      "end": "2026-12-28T16:48:58+00:00",
+      "issues": [],
+      "input_sha256": "16bef3fbd81e0ab39c2c2358a6cad86975d086e2d1f00ebf428174e2cf22b546",
+      "model": "gpt-6.3-astra",
+      "reasoning": "high",
+      "tier": "priority",
+      "text": "{\"assign\":\"ABCC\",\"cue\":[\"Raised glazed cockpit, closely flanking engines and a prominent undernose gondola.\",\"Rounded fin with stepped rudder hinge, exposed tailwheel and dorsal gun position.\",\"Long, deep fuselages with blunt tail ends and relatively straight tapered wings.\",\"Closely spaced radial engines, broad tapered wings and a rounded fuselage end projecting beyond the tailplane.\"]}",
+      "usage": {
+        "input_tokens": 9417,
+        "output_tokens": 148,
+        "total_tokens": 9565
+      }
+    },
+    {
+      "start": "2026-12-28T16:48:58+00:00",
+      "end": "2026-12-28T16:49:04+00:00",
+      "issues": [],
+      "input_sha256": "3feb5b82c7ec6feabfc9ddc1996c1e8a7ff35f22ceef7adec82461f2924b351d",
+      "model": "gpt-6.3-astra",
+      "reasoning": "high",
+      "tier": "default",
+      "text": "{\"assign\":\"BA\",\"cue\":[\"Long, deep fuselage projecting beyond the fin, with closely spaced engines and gently tapered wings.\",\"Broad rounded fin, oval tailplane, rounded wingtips and prominent dorsal turret.\"]}",
+      "usage": {
+        "input_tokens": 5489,
+        "output_tokens": 94,
+        "total_tokens": 5583
+      }
+    },
+    {
+      "start": "2026-12-28T16:49:04+00:00",
+      "end": "2026-12-28T16:49:10+00:00",
+      "issues": [],
+      "input_sha256": "bbc105d4ea2b52d463aca5ac88b4902b0606b294ba282dd0cc68d50fdce3a0e5",
+      "model": "gpt-6.3-astra",
+      "reasoning": "high",
+      "tier": null,
+      "text": "{\"assign\":\"AB\",\"cue\":[\"Rounded extensively glazed nose, low dorsal blister and upright rounded fin match A.\",\"Swept triangular fin with stepped rudder hinge, slender rear fuselage and aft dorsal gun position match B.\"]}",
+      "usage": {
+        "input_tokens": 8020,
+        "output_tokens": 79,
+        "total_tokens": 8099
+      }
+    },
+    {
+      "start": "2026-12-28T16:49:11+00:00",
+      "end": "2026-12-28T16:49:19+00:00",
+      "issues": [],
+      "input_sha256": "8829897038373623241cf699dff579201930aa8b537bd77e69b7915242525cd0",
+      "model": "gpt-6.3-astra",
+      "reasoning": "high",
+      "tier": null,
+      "text": "{\"assign\":\"ABC\",\"cue\":[\"Twin rounded tail fins, glazed nose and long projecting engine nacelles.\",\"Broad round-tipped wings, sharply pointed nacelle fairings and small twin fins.\",\"Long tapered wings, closely spaced engines and a single central tail fin.\"]}",
+      "usage": {
+        "input_tokens": 10822,
+        "output_tokens": 92,
+        "total_tokens": 10914
+      }
+    },
+    {
+      "start": "2026-12-28T16:49:19+00:00",
+      "end": "2026-12-28T16:49:32+00:00",
+      "issues": [],
+      "input_sha256": "6c6e0af6ec5ec0e79a95265f601a51d6d62261f3110ce5c9c7770f035b6209a1",
+      "model": "gpt-6.3-astra",
+      "reasoning": "high",
+      "tier": "priority",
+      "text": "{\"assign\":\"AB\",\"cue\":[\"Rounded elliptical wingtips and a broad triangular fin match A.\",\"Squared wingtips and a distinct intake beneath the radial engine match B.\"]}",
+      "usage": {
+        "input_tokens": 4555,
+        "output_tokens": 101,
+        "total_tokens": 4656
+      }
+    },
+    {
+      "start": "2026-12-28T16:49:32+00:00",
+      "end": "2026-12-28T16:49:45+00:00",
+      "issues": [],
+      "input_sha256": "558d3cb10fc21a43ce44d6bfc3363e17cf79720038fc0a6912ac14df181b206a",
+      "model": "gpt-6.3-astra",
+      "reasoning": "high",
+      "tier": "priority",
+      "text": "{\"assign\":\"BA\",\"cue\":[\"Long narrow wings and broad oval twin fins match B.\",\"Tall narrow twin fins, tapered wings and visible tailwheel match A.\"]}",
+      "usage": {
+        "input_tokens": 8026,
+        "output_tokens": 90,
+        "total_tokens": 8116
+      }
+    },
+    {
+      "start": "2026-12-28T16:49:45+00:00",
+      "end": "2026-12-28T16:49:50+00:00",
+      "issues": [],
+      "input_sha256": "9f80035842be5118ed16a091973aa584b59c2d7bf5730e53adedcdd9e58343ef",
+      "model": "gpt-6.3-astra",
+      "reasoning": "high",
+      "tier": "priority",
+      "text": "{\"assign\":\"BA\",\"cue\":[\"Rounded swept fin, exposed tailwheel and dorsal gun position match B.\",\"Closely spaced engines, long tapered wings and broad triangular tailplane match A.\"]}",
+      "usage": {
+        "input_tokens": 5676,
+        "output_tokens": 65,
+        "total_tokens": 5741
+      }
+    },
+    {
+      "start": "2026-12-28T16:49:51+00:00",
+      "end": "2026-12-28T16:50:05+00:00",
+      "issues": [],
+      "input_sha256": "9706d9df0bad28cd702b73819ab0b31ce2129e215f124932a8289e094dd07d20",
+      "model": "gpt-6.3-astra",
+      "reasoning": "high",
+      "tier": "priority",
+      "text": "{\"assign\":\"AB\",\"cue\":[\"Widely spaced engine nacelles, slender tapered wings and a tapered tailplane match A.\",\"Rounded glazed nose, low-mounted broad wings and a dorsal canopy ahead of the mast match B.\"]}",
+      "usage": {
+        "input_tokens": 4555,
+        "output_tokens": 108,
+        "total_tokens": 4663
+      }
+    },
+    {
+      "start": "2026-12-28T16:50:05+00:00",
+      "end": "2026-12-28T16:50:10+00:00",
+      "issues": [],
+      "input_sha256": "9397b4a1f904b584509c8729cfdad8ff010c6dd513d9a6a1853625275388d3e0",
+      "model": "gpt-6.3-astra",
+      "reasoning": "high",
+      "tier": "default",
+      "text": "{\"assign\":\"BA\",\"cue\":[\"Low angular canopy, slender rear fuselage and prominent spinner match B.\",\"Deep fuselage, upright multi-pane canopy and tall rounded fin match A.\"]}",
+      "usage": {
+        "input_tokens": 5536,
+        "output_tokens": 42,
+        "total_tokens": 5578
+      }
+    },
+    {
+      "start": "2026-12-28T16:50:10+00:00",
+      "end": "2026-12-28T16:50:15+00:00",
+      "issues": [],
+      "input_sha256": "96c16bb29874dd31c4bb23da4889fc91299ecb137db25bb05f73be58229ba24e",
+      "model": "gpt-6.3-astra",
+      "reasoning": "high",
+      "tier": "priority",
+      "text": "{\"assign\":\"AB\",\"cue\":[\"Swept triangular fin, exposed tailwheel and dorsal gun well aft of the wing match A.\",\"Closely spaced engines, broad rounded wings and elliptical tailplane match B.\"]}",
+      "usage": {
+        "input_tokens": 5489,
+        "output_tokens": 114,
+        "total_tokens": 5603
+      }
+    },
+    {
+      "start": "2026-12-28T16:50:16+00:00",
+      "end": "2026-12-28T16:50:23+00:00",
+      "issues": [],
+      "input_sha256": "12457d8baee63f2942567cd8c296b5b5aafd1fec6d3bc81d6c847f2ab8fb836e",
+      "model": "gpt-6.3-astra",
+      "reasoning": "high",
+      "tier": "default",
+      "text": "{\"assign\":\"CBAAC\",\"cue\":[\"Long glazed nose, aft dorsal turret and broad rounded twin fins.\",\"Rounded wingtips, pointed nacelle tails and slender fuselage extending beyond the twin fins.\",\"Long boxy fuselage, projecting rear turret and tall twin fins.\",\"Strongly tapered wing trailing edges and twin fins inset from the tailplane tips.\",\"Round radial engine cowlings, long glazed nose and broad twin endplate fins.\"]}",
+      "usage": {
+        "input_tokens": 10498,
+        "output_tokens": 128,
+        "total_tokens": 10626
+      }
+    },
+    {
+      "start": "2026-12-28T16:50:23+00:00",
+      "end": "2026-12-28T16:50:27+00:00",
+      "issues": [],
+      "input_sha256": "52581bbc68aa621ddf69d88019ea0891faeccd5e4d255b5fd9a55106230df0c3",
+      "model": "gpt-6.3-astra",
+      "reasoning": "high",
+      "tier": "priority",
+      "text": "{\"assign\":\"AB\",\"cue\":[\"Rounded nose, circular cabin windows and smoothly curved fin match A.\",\"Closely spaced engine nacelles, pronounced outer-wing dihedral and projecting belly gondola match B.\"]}",
+      "usage": {
+        "input_tokens": 5115,
+        "output_tokens": 72,
+        "total_tokens": 5187
+      }
+    },
+    {
+      "start": "2026-12-28T16:50:27+00:00",
+      "end": "2026-12-28T16:50:33+00:00",
+      "issues": [],
+      "input_sha256": "d98a88ef4fd426204088277444e3f605fc63b4d86194eaec0a4921837143f079",
+      "model": "gpt-6.3-astra",
+      "reasoning": "high",
+      "tier": "priority",
+      "text": "{\"assign\":\"BA\",\"cue\":[\"Rounded wingtips, long glazed cockpit canopy and narrow oval twin fins match B.\",\"More angular tapered wings, low cockpit profile and broad rounded twin fins match A.\"]}",
+      "usage": {
+        "input_tokens": 5583,
+        "output_tokens": 63,
+        "total_tokens": 5646
+      }
+    },
+    {
+      "start": "2026-12-28T16:50:33+00:00",
+      "end": "2026-12-28T16:50:38+00:00",
+      "issues": [],
+      "input_sha256": "b491b0e1f053e823341608447653360b0c863b0157d7961878f4c2ec6bb69a7a",
+      "model": "gpt-6.3-astra",
+      "reasoning": "high",
+      "tier": "priority",
+      "text": "{\"assign\":\"AB\",\"cue\":[\"Deep boat hull, unbraced high wing and widely spaced rounded twin fins.\",\"Four-engine parasol wing raised above the hull on prominent diagonal struts.\"]}",
+      "usage": {
+        "input_tokens": 5489,
+        "output_tokens": 44,
+        "total_tokens": 5533
+      }
+    },
+    {
+      "start": "2026-12-28T16:50:38+00:00",
+      "end": "2026-12-28T16:50:43+00:00",
+      "issues": [],
+      "input_sha256": "e0eb49ae742d85c6c923dbc0a33bc200970290e939bc2451b5e2fde78ac02d13",
+      "model": "gpt-6.3-astra",
+      "reasoning": "high",
+      "tier": "priority",
+      "text": "{\"assign\":\"BA\",\"cue\":[\"Prominent pointed spinner, low angular canopy and slender rear fuselage match B.\",\"Small spinner, deep radial cowling with lower intake and raised framed canopy match A.\"]}",
+      "usage": {
+        "input_tokens": 5536,
+        "output_tokens": 63,
+        "total_tokens": 5599
+      }
+    },
+    {
+      "start": "2026-12-28T16:50:43+00:00",
+      "end": "2026-12-28T16:50:47+00:00",
+      "issues": [],
+      "input_sha256": "5da4e215eeae2f6b5bd0c3962efc5e8e37aebdba59836c379869378e4096799e",
+      "model": "gpt-6.3-astra",
+      "reasoning": "high",
+      "tier": "priority",
+      "text": "{\"assign\":\"AB\",\"cue\":[\"Twin rounded tail fins, four engines and a high wing mounted directly on the deep hull.\",\"Single tail fin and elevated parasol wing above a slender, upturned boat hull.\"]}",
+      "usage": {
+        "input_tokens": 5489,
+        "output_tokens": 48,
+        "total_tokens": 5537
+      }
+    }
+  ],
+  "report": {
+    "stats": {
+      "cases": 36,
+      "valid": 36,
+      "photos": 94,
+      "correct_photos": 94,
+      "exact": 36,
+      "omit": 29,
+      "omit_correct": 29,
+      "runner-up": 7,
+      "runner-up_correct": 7
+    },
+    "missed": []
+  }
+}
