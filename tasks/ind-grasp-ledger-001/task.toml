@@ -1,0 +1,42 @@
+schema_version = "1.4"
+artifacts = [
+  { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/ind-grasp-ledger-001"
+version = "0.1.0"
+description = "Reconstruct jaw travel and three-dimensional transfer records from a wrist microphone and two fixed views of an assembly cell."
+keywords = ["robot assembly", "gripper aperture", "motor acoustics", "contact events", "stereo metrology"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D04 Industrial Engineering"
+capability = "III. Super-Decoding"
+modality = "audio_visual"
+source_platform = "TU Wien Research Data"
+source_id = "REASSEMBLE, https://doi.org/10.48436/0ewrv-8cb44"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = false
+video_resolution = "960x360"
+video_fps = 15
+# Combined duration of the three recordings and the calibration filmstrip.
+video_duration_sec = 247.0
+reward_rule = "All strokes in order. Time within 0.22 s, aperture within 5 mm, each 3D point within 55 mm Euclidean, and peak height within 25 mm."
+
+[agent]
+timeout_sec = 10800
+
+[environment]
+build_timeout_sec = 1200
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 90
+environment_mode = "shared"
+user = "root"
