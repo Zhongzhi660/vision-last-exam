@@ -1,0 +1,21 @@
+{
+  "sequence": "006_mustard_bottle_010_potted_meat_can_005_tomato_soup_can",
+  "all_frames": 1366,
+  "frame_rate": 30,
+  "frames": 1080,
+  "objects": {
+    "C": "005_tomato_soup_can",
+    "B": "006_mustard_bottle",
+    "T": "010_potted_meat_can"
+  },
+  "directions": ["BC", "TB", "BT", "CB", "TC", "CT"],
+  "bin_frames": 6,
+  "sliding_bins": 10,
+  "rms_degrees": 7.0,
+  "window_degrees": 15.0,
+  "slew_rms": 0.12,
+  "noise_seed": 20261229,
+  "noise_trials": 160,
+  "noise_correlation_frames": [6, 12, 18, 24],
+  "noise_std_mm_degrees": [1.5, 1.5, 11, 2.5, 2.5, 2.5]
+}

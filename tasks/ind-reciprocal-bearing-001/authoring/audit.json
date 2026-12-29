@@ -1,0 +1,512 @@
+{
+  "source": {
+    "C": {
+      "vertex_count": 7850,
+      "max_orthogonality_error": 3.565783204262374e-07,
+      "max_determinant_error": 2.4147775401495153e-07,
+      "max_scan_roundtrip_mm": 2.3480185464362513e-13,
+      "flagged_hidden_count": 81,
+      "identical_adjacent_matrix_count": 0,
+      "longest_identical_run_transitions": 0,
+      "adjacent_mm_p0_50_95_100": [
+        0.002005,
+        0.21549,
+        7.88262,
+        14.497463
+      ],
+      "adjacent_deg_p0_50_95_100": [
+        0.002504,
+        0.298178,
+        4.808845,
+        14.801358
+      ]
+    },
+    "B": {
+      "vertex_count": 7866,
+      "max_orthogonality_error": 3.689061330858223e-07,
+      "max_determinant_error": 2.2198075277923834e-07,
+      "max_scan_roundtrip_mm": 1.2789769243681803e-13,
+      "flagged_hidden_count": 17,
+      "identical_adjacent_matrix_count": 0,
+      "longest_identical_run_transitions": 0,
+      "adjacent_mm_p0_50_95_100": [
+        0.003192,
+        0.789299,
+        7.686061,
+        17.412997
+      ],
+      "adjacent_deg_p0_50_95_100": [
+        0.001287,
+        0.48006,
+        5.187001,
+        10.918156
+      ]
+    },
+    "T": {
+      "vertex_count": 7856,
+      "max_orthogonality_error": 3.381988433748262e-07,
+      "max_determinant_error": 2.7580699979434797e-07,
+      "max_scan_roundtrip_mm": 1.302446348448666e-13,
+      "flagged_hidden_count": 68,
+      "identical_adjacent_matrix_count": 0,
+      "longest_identical_run_transitions": 0,
+      "adjacent_mm_p0_50_95_100": [
+        0.002074,
+        0.030199,
+        5.911026,
+        15.685389
+      ],
+      "adjacent_deg_p0_50_95_100": [
+        0.00114,
+        0.032988,
+        2.163588,
+        7.38308
+      ]
+    },
+    "first_out_of_image_index": 1105
+  },
+  "targets": {
+    "BC": {
+      "frame_range_mm_p0_50_95_100": [
+        138.775339,
+        291.213577,
+        403.647764,
+        430.806641
+      ],
+      "frame_turn_deg_p0_50_95_100": [
+        0.000803,
+        0.465217,
+        5.360997,
+        10.358812
+      ],
+      "minimum_sum_length": 5.861887159870774,
+      "max_discrepancy_deg": 6.763664421104519e-06
+    },
+    "TB": {
+      "frame_range_mm_p0_50_95_100": [
+        127.917834,
+        246.778423,
+        346.231247,
+        421.515925
+      ],
+      "frame_turn_deg_p0_50_95_100": [
+        0.000667,
+        0.320523,
+        2.359277,
+        6.540143
+      ],
+      "minimum_sum_length": 5.976273245167935,
+      "max_discrepancy_deg": 5.032992046037962e-06
+    },
+    "BT": {
+      "frame_range_mm_p0_50_95_100": [
+        127.917835,
+        246.778422,
+        346.231228,
+        421.515908
+      ],
+      "frame_turn_deg_p0_50_95_100": [
+        0.001222,
+        0.512926,
+        4.889524,
+        10.254161
+      ],
+      "minimum_sum_length": 5.860458369641232,
+      "max_discrepancy_deg": 7.151702517627725e-06
+    },
+    "CB": {
+      "frame_range_mm_p0_50_95_100": [
+        138.775347,
+        291.213556,
+        403.647757,
+        430.806632
+      ],
+      "frame_turn_deg_p0_50_95_100": [
+        0.001368,
+        0.502903,
+        4.438493,
+        14.209664
+      ],
+      "minimum_sum_length": 5.745620441856158,
+      "max_discrepancy_deg": 4.496685691651776e-06
+    },
+    "TC": {
+      "frame_range_mm_p0_50_95_100": [
+        103.411786,
+        200.295403,
+        308.03124,
+        377.621791
+      ],
+      "frame_turn_deg_p0_50_95_100": [
+        0.001556,
+        0.469042,
+        2.719973,
+        7.505871
+      ],
+      "minimum_sum_length": 5.9745520508006695,
+      "max_discrepancy_deg": 6.769623432410665e-06
+    },
+    "CT": {
+      "frame_range_mm_p0_50_95_100": [
+        103.411791,
+        200.295404,
+        308.031234,
+        377.621763
+      ],
+      "frame_turn_deg_p0_50_95_100": [
+        0.000907,
+        0.620229,
+        4.305214,
+        16.350805
+      ],
+      "minimum_sum_length": 5.804202525127719,
+      "max_discrepancy_deg": 6.0648954311633835e-06
+    }
+  },
+  "shift_maximum_over_pairs_global_window_increment": {
+    "C_-2": [
+      3.701411,
+      9.984675,
+      0.053668
+    ],
+    "C_-1": [
+      1.865427,
+      4.986104,
+      0.028642
+    ],
+    "C_+1": [
+      1.880905,
+      4.992797,
+      0.030384
+    ],
+    "C_+2": [
+      3.756424,
+      9.970576,
+      0.059085
+    ],
+    "B_-2": [
+      4.262536,
+      7.9464,
+      0.053723
+    ],
+    "B_-1": [
+      2.134121,
+      3.96576,
+      0.027033
+    ],
+    "B_+1": [
+      2.131983,
+      3.956882,
+      0.026819
+    ],
+    "B_+2": [
+      4.250821,
+      7.858967,
+      0.052901
+    ],
+    "T_-2": [
+      1.495112,
+      3.946512,
+      0.017815
+    ],
+    "T_-1": [
+      0.753518,
+      1.983233,
+      0.009322
+    ],
+    "T_+1": [
+      0.749734,
+      1.95737,
+      0.009525
+    ],
+    "T_+2": [
+      1.500736,
+      3.901471,
+      0.019534
+    ],
+    "all_-2": [
+      4.51145,
+      10.337216,
+      0.054982
+    ],
+    "all_-1": [
+      2.258659,
+      5.163528,
+      0.029083
+    ],
+    "all_+1": [
+      2.255814,
+      5.168523,
+      0.030756
+    ],
+    "all_+2": [
+      4.498212,
+      10.322725,
+      0.059845
+    ]
+  },
+  "images": {
+    "rgb_rms_8bit_per_frame_p0_50_95_100": [
+      2.954012,
+      3.859944,
+      4.109154,
+      4.168415
+    ],
+    "blue_plane_residual_mm_first_last_p10_50_90": {
+      "0": [
+        -5.230769,
+        0.00371,
+        5.395461
+      ],
+      "1079": [
+        -5.055513,
+        -0.238725,
+        6.045904
+      ]
+    },
+    "lag_convention_pose_index_minus_frame": [
+      -5,
+      -4,
+      -3,
+      -2,
+      -1,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "C": {
+      "frames_with_any_projected_vertex_outside": 0,
+      "depth_all": {
+        "total_frames": 1080,
+        "supported_frames": 1080,
+        "supported_pixels_per_frame_p0_50_95_100": [
+          6.0,
+          3684.0,
+          4153.05,
+          4636.0
+        ],
+        "median_frame_signed_mm": 7.2071533203125,
+        "frame_median_absolute_mm_p0_50_95_100": [
+          2.859192,
+          10.097549,
+          369.490222,
+          584.984924
+        ],
+        "median_fraction_within_25_mm": 0.9119935939144798,
+        "majority_nearer_than_prediction_by_over_25_mm": 104,
+        "longest_majority_nearer_run": 29
+      },
+      "depth_visible": {
+        "total_frames": 999,
+        "supported_frames": 999,
+        "supported_pixels_per_frame_p0_50_95_100": [
+          737.0,
+          3685.0,
+          4137.1,
+          4636.0
+        ],
+        "median_frame_signed_mm": 7.68280029296875,
+        "frame_median_absolute_mm_p0_50_95_100": [
+          2.859192,
+          9.685608,
+          17.013547,
+          487.394043
+        ],
+        "median_fraction_within_25_mm": 0.9141619279718386,
+        "majority_nearer_than_prediction_by_over_25_mm": 32,
+        "longest_majority_nearer_run": 16
+      },
+      "depth_flagged_hidden": {
+        "total_frames": 81,
+        "supported_frames": 81,
+        "supported_pixels_per_frame_p0_50_95_100": [
+          6.0,
+          2816.0,
+          4171.0,
+          4189.0
+        ],
+        "median_frame_signed_mm": -377.09039306640625,
+        "frame_median_absolute_mm_p0_50_95_100": [
+          11.76355,
+          377.090393,
+          583.522217,
+          584.984924
+        ],
+        "median_fraction_within_25_mm": 0.0,
+        "majority_nearer_than_prediction_by_over_25_mm": 72,
+        "longest_majority_nearer_run": 28
+      },
+      "dynamic_flow_transitions": 368,
+      "median_lag_error_px": [
+        2.2016,
+        1.9981,
+        1.72849,
+        1.49024,
+        1.18225,
+        0.88074,
+        0.80745,
+        1.04111,
+        1.42217,
+        1.65474,
+        1.87751
+      ]
+    },
+    "B": {
+      "frames_with_any_projected_vertex_outside": 0,
+      "depth_all": {
+        "total_frames": 1080,
+        "supported_frames": 1080,
+        "supported_pixels_per_frame_p0_50_95_100": [
+          1116.0,
+          8173.0,
+          9929.0,
+          10772.0
+        ],
+        "median_frame_signed_mm": 4.798736572265625,
+        "frame_median_absolute_mm_p0_50_95_100": [
+          2.796692,
+          6.431335,
+          245.010626,
+          538.738464
+        ],
+        "median_fraction_within_25_mm": 0.9643307075572944,
+        "majority_nearer_than_prediction_by_over_25_mm": 131,
+        "longest_majority_nearer_run": 59
+      },
+      "depth_visible": {
+        "total_frames": 1063,
+        "supported_frames": 1063,
+        "supported_pixels_per_frame_p0_50_95_100": [
+          1116.0,
+          8180.0,
+          9929.0,
+          10772.0
+        ],
+        "median_frame_signed_mm": 4.842529296875,
+        "frame_median_absolute_mm_p0_50_95_100": [
+          2.796692,
+          6.396851,
+          171.581436,
+          519.955383
+        ],
+        "median_fraction_within_25_mm": 0.9658486102897693,
+        "majority_nearer_than_prediction_by_over_25_mm": 114,
+        "longest_majority_nearer_run": 55
+      },
+      "depth_flagged_hidden": {
+        "total_frames": 17,
+        "supported_frames": 17,
+        "supported_pixels_per_frame_p0_50_95_100": [
+          3875.0,
+          5493.0,
+          7474.6,
+          7477.0
+        ],
+        "median_frame_signed_mm": -526.2352294921875,
+        "frame_median_absolute_mm_p0_50_95_100": [
+          262.664612,
+          526.235229,
+          538.066418,
+          538.738464
+        ],
+        "median_fraction_within_25_mm": 0.0,
+        "majority_nearer_than_prediction_by_over_25_mm": 17,
+        "longest_majority_nearer_run": 13
+      },
+      "dynamic_flow_transitions": 523,
+      "median_lag_error_px": [
+        1.90281,
+        1.73901,
+        1.50627,
+        1.25636,
+        1.02117,
+        0.83357,
+        0.80499,
+        0.9434,
+        1.23313,
+        1.46754,
+        1.70363
+      ]
+    },
+    "T": {
+      "frames_with_any_projected_vertex_outside": 0,
+      "depth_all": {
+        "total_frames": 1080,
+        "supported_frames": 1080,
+        "supported_pixels_per_frame_p0_50_95_100": [
+          87.0,
+          3409.5,
+          4234.05,
+          4306.0
+        ],
+        "median_frame_signed_mm": 9.074172973632812,
+        "frame_median_absolute_mm_p0_50_95_100": [
+          5.152771,
+          10.266357,
+          557.383676,
+          663.861053
+        ],
+        "median_fraction_within_25_mm": 0.8887105664170152,
+        "majority_nearer_than_prediction_by_over_25_mm": 97,
+        "longest_majority_nearer_run": 68
+      },
+      "depth_visible": {
+        "total_frames": 1012,
+        "supported_frames": 1012,
+        "supported_pixels_per_frame_p0_50_95_100": [
+          87.0,
+          3419.5,
+          4238.8,
+          4306.0
+        ],
+        "median_frame_signed_mm": 9.337310791015625,
+        "frame_median_absolute_mm_p0_50_95_100": [
+          5.152771,
+          10.141602,
+          13.521423,
+          663.861053
+        ],
+        "median_fraction_within_25_mm": 0.8923433615839209,
+        "majority_nearer_than_prediction_by_over_25_mm": 29,
+        "longest_majority_nearer_run": 13
+      },
+      "depth_flagged_hidden": {
+        "total_frames": 68,
+        "supported_frames": 68,
+        "supported_pixels_per_frame_p0_50_95_100": [
+          1251.0,
+          3278.5,
+          3707.75,
+          3815.0
+        ],
+        "median_frame_signed_mm": -570.330322265625,
+        "frame_median_absolute_mm_p0_50_95_100": [
+          171.321045,
+          570.330322,
+          648.830267,
+          654.293488
+        ],
+        "median_fraction_within_25_mm": 0.0,
+        "majority_nearer_than_prediction_by_over_25_mm": 68,
+        "longest_majority_nearer_run": 47
+      },
+      "dynamic_flow_transitions": 242,
+      "median_lag_error_px": [
+        2.27915,
+        2.00956,
+        1.70605,
+        1.41638,
+        1.07968,
+        0.89392,
+        1.04399,
+        1.15456,
+        1.36698,
+        1.66604,
+        2.05347
+      ]
+    }
+  }
+}

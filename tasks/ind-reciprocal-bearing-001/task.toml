@@ -1,0 +1,41 @@
+schema_version = "1.4"
+artifacts = [
+  { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/ind-reciprocal-bearing-001"
+version = "0.1.0"
+description = "Reconstruct six steering traces in the moving coordinate systems of three packages during occluded manual handling."
+keywords = ["pointing", "rigid motion", "hand manipulation", "occlusion", "motion capture"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D04 Industrial Engineering"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+source_platform = "Hugging Face Datasets"
+source_id = "tzuyuanlin/YCBMultiTrack, a2c55bf57fbbe7820275a0c34af4b88276448580, Real/006_mustard_bottle_010_potted_meat_can_005_tomato_soup_can, 000000-001079"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "640x480"
+video_fps = 30
+video_duration_sec = 36
+reward_rule = "Each of six directed traces must have angular RMS <= 7 deg overall and <= 15 deg in every 10-update window, with RMS vector increment error <= 0.12. Numerical allowance 1e-10."
+
+[agent]
+timeout_sec = 10800
+
+[environment]
+build_timeout_sec = 1200
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 90
+environment_mode = "shared"
+user = "root"
